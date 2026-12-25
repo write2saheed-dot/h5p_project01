@@ -3,11 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Writing Learning Objectives | Your Learning Hub</title>
+  <title>Physics: Forces and Motion | Your Learning Hub</title>
 
   <style>
     :root {
-      /* Change these values to match your website. */
       --brand: #2345a5;
       --brand-light: #eaf0ff;
       --page-bg: #f4f7fc;
@@ -31,6 +30,7 @@
     }
 
     a { color: var(--brand); }
+
     a:focus-visible {
       outline: 3px solid var(--brand);
       outline-offset: 4px;
@@ -58,11 +58,6 @@
     }
 
     .header-inner {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: .75rem 1.5rem;
       padding-block: .9rem;
     }
 
@@ -92,13 +87,6 @@
       height: 2.5rem;
       max-width: 8rem;
       object-fit: contain;
-    }
-
-    .site-nav a {
-      display: inline-block;
-      padding: .4rem 0;
-      font-weight: 650;
-      text-underline-offset: .2em;
     }
 
     main {
@@ -168,38 +156,33 @@
   <header class="site-header">
     <div class="layout header-inner">
       <a class="brand" href="./">
-        <!-- Replace the span below with:
+        <!-- To use your own logo, replace the span with:
         <img class="brand-logo" src="./assets/logo.svg" alt="">
-        Keep alt="" if the visible site name already identifies the brand.
         -->
         <span class="logo-placeholder" aria-hidden="true">LH</span>
         <span>Your Learning Hub</span>
       </a>
-
-      <nav class="site-nav" aria-label="Main navigation">
-        <a href="#presentation">Go to presentation</a>
-      </nav>
     </div>
   </header>
 
   <main id="main-content" class="layout" tabindex="-1">
     <header class="lesson-header">
       <p class="label">Interactive lesson</p>
-      <h1>Writing Learning Objectives with Bloom’s Taxonomy</h1>
+      <h1>Physics: Forces and Motion</h1>
       <p class="lesson-intro">
-        Explore the six levels of the revised taxonomy and check your
-        understanding with a question on each slide.
+        Explore the differences between speed, velocity, and acceleration,
+        then check your understanding with interactive activities.
       </p>
     </header>
 
-    <section id="presentation" aria-label="Interactive presentation">
+    <section id="presentation" aria-label="Interactive physics lesson">
       <div class="player-card">
-        <p id="player-status" role="status">Loading presentation…</p>
-        <noscript>This presentation requires JavaScript to play.</noscript>
+        <p id="player-status" role="status">Loading lesson…</p>
+        <noscript>This lesson requires JavaScript to play.</noscript>
         <div id="h5p-container"></div>
       </div>
       <p class="player-note">
-        Use the controls in the player to move between slides.
+        Use the player controls to navigate the lesson.
       </p>
     </section>
   </main>
@@ -222,8 +205,7 @@
         });
         status.hidden = true;
       } catch (error) {
-        status.textContent =
-          'The presentation could not load. Try refreshing the page.';
+        status.textContent = 'The lesson could not load. Try refreshing the page.';
         console.error('H5P player failed to load:', error);
       }
     });

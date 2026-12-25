@@ -3,144 +3,92 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Home | Your Learning Hub</title>
-  <style>
-    :root {
-      --brand: #2345a5;
-      --brand-light: #eaf0ff;
-      --page-bg: #f4f7fc;
-      --surface: #ffffff;
-      --text: #17233b;
-      --muted: #465571;
-      --border: #d9e2ef;
-    }
+  <title>Subjects | Your Learning Hub</title>
 
-    * { box-sizing: border-box; }
+  <style>
+    * {
+      box-sizing: border-box;
+    }
 
     body {
       margin: 0;
       min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      background: var(--page-bg);
-      color: var(--text);
-      font: 1rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
-    }
-
-    .layout {
-      width: min(72rem, calc(100% - 2rem));
-      margin-inline: auto;
-    }
-
-    .site-header {
-      padding-block: 1rem;
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: .75rem;
-      font-weight: 750;
-    }
-
-    .brand-mark {
-      display: grid;
-      place-items: center;
-      width: 2.5rem;
-      height: 2.5rem;
-      border-radius: .65rem;
-      background: var(--brand);
-      color: #fff;
+      background: #f6f6f6;
+      color: #111;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
     }
 
     main {
-      flex: 1;
-      padding-block: clamp(2rem, 7vw, 5rem);
-      text-align: center;
+      max-width: 96rem;
+      margin-inline: auto;
+      padding: 1.5rem clamp(1.25rem, 3.2vw, 3rem) 4rem;
     }
 
     h1 {
-      margin: 0 0 1.5rem;
-      font-size: clamp(1.8rem, 5vw, 2.75rem);
+      margin: 0 0 clamp(2rem, 5vw, 4rem);
+      text-align: center;
+      font-size: clamp(1.9rem, 4vw, 2.4rem);
       line-height: 1.2;
     }
 
-    .project-tile {
+    .subjects {
       display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: .65rem;
-      width: min(100%, 25rem);
-      margin-inline: auto;
-      padding: 1.5rem;
-      border: 1px solid var(--border);
-      border-radius: 1rem;
-      background: var(--surface);
-      box-shadow: 0 .5rem 1.5rem rgba(23, 35, 59, .08);
-      color: var(--text);
-      text-align: left;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+
+    .subject-tile {
+      display: block;
+      width: min(100%, 10rem);
+      border-radius: 14px;
+      color: inherit;
+      text-align: center;
       text-decoration: none;
     }
 
-    .project-tile:hover { border-color: var(--brand); }
-
-    .project-tile:focus-visible {
-      outline: 3px solid var(--brand);
-      outline-offset: 4px;
+    .subject-cover {
+      display: block;
+      width: 100%;
+      aspect-ratio: 216 / 300;
+      border-radius: 14px;
+      background: #eee4d4 url("./physics-cover.jpg") center / cover no-repeat;
+      box-shadow: 0 6px 16px rgb(0 0 0 / 12%);
     }
 
-    .tile-label {
-      padding: .2rem .7rem;
-      border-radius: 999px;
-      background: var(--brand-light);
-      color: var(--brand);
-      font-size: .875rem;
-      font-weight: 700;
+    .subject-name {
+      display: block;
+      margin-top: .65rem;
+      font-size: 1.25rem;
+      line-height: 1.25;
     }
 
-    .tile-title {
-      font-size: 1.35rem;
-      font-weight: 750;
-    }
-
-    .tile-action {
-      color: var(--brand);
-      font-weight: 650;
+    .subject-tile:hover .subject-name {
       text-decoration: underline;
       text-underline-offset: .2em;
     }
 
-    .site-footer {
-      padding-block: 1rem;
-      border-top: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--muted);
-      font-size: .9rem;
+    .subject-tile:focus-visible {
+      outline: 3px solid #2345a5;
+      outline-offset: 6px;
+    }
+
+    @media (max-width: 36rem) {
+      .subjects {
+        justify-content: center;
+      }
     }
   </style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="layout brand">
-      <span class="brand-mark" aria-hidden="true">LH</span>
-      <span>Your Learning Hub</span>
+  <main>
+    <h1>Subjects</h1>
+
+    <div class="subjects">
+      <a class="subject-tile" href="./physics.html">
+        <span class="subject-cover" aria-hidden="true"></span>
+        <span class="subject-name">Physics</span>
+      </a>
     </div>
-  </header>
-
-  <main class="layout">
-    <h1>Welcome to Your Learning Hub</h1>
-
-    <a class="project-tile" href="./h5p01.html">
-      <span class="tile-label">Interactive lesson</span>
-      <span class="tile-title">My H5P Project</span>
-      <span class="tile-action">Open presentation <span aria-hidden="true">→</span></span>
-    </a>
   </main>
-
-  <footer class="site-footer">
-    <div class="layout">Your Learning Hub</div>
-  </footer>
 </body>
 </html>
