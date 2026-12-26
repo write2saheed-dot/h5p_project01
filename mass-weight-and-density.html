@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Physics: Mass, Weight and Density | Your Learning Hub</title>
+
+  <style>
+    :root {
+      --brand: #2345a5;
+      --brand-light: #eaf0ff;
+      --page-bg: #f4f7fc;
+      --surface: #ffffff;
+      --text: #17233b;
+      --muted: #465571;
+      --border: #d9e2ef;
+      --page-width: 72rem;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: var(--page-bg);
+      color: var(--text);
+      font: 1rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    a { color: var(--brand); }
+
+    a:focus-visible {
+      outline: 3px solid var(--brand);
+      outline-offset: 4px;
+    }
+
+    .layout {
+      width: min(var(--page-width), calc(100% - 2rem));
+      margin-inline: auto;
+    }
+
+    .skip-link {
+      position: absolute;
+      inset: .5rem auto auto 1rem;
+      z-index: 10;
+      padding: .5rem 1rem;
+      background: var(--surface);
+      transform: translateY(-150%);
+    }
+
+    .skip-link:focus { transform: translateY(0); }
+
+    .site-header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      padding-block: .9rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: .75rem;
+      color: var(--text);
+      font-weight: 750;
+      text-decoration: none;
+    }
+
+    .logo-placeholder {
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+      width: 2.5rem;
+      height: 2.5rem;
+      border-radius: .65rem;
+      background: var(--brand);
+      color: #fff;
+    }
+
+    .brand-logo {
+      display: block;
+      width: auto;
+      height: 2.5rem;
+      max-width: 8rem;
+      object-fit: contain;
+    }
+
+    main {
+      flex: 1;
+      padding-block: clamp(1.5rem, 5vw, 3.5rem);
+    }
+
+    .lesson-header { margin-bottom: 1.25rem; }
+
+    .label {
+      display: inline-block;
+      margin: 0 0 .65rem;
+      padding: .2rem .7rem;
+      border-radius: 999px;
+      background: var(--brand-light);
+      color: var(--brand);
+      font-size: .875rem;
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.75rem, 4vw, 2.75rem);
+      line-height: 1.15;
+      letter-spacing: -.025em;
+    }
+
+    .player-card {
+      padding: clamp(.5rem, 2vw, 1.25rem);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      background: var(--surface);
+      box-shadow: 0 .6rem 1.8rem rgba(23, 35, 59, .08);
+    }
+
+    #h5p-container { width: 100%; }
+
+    #player-status {
+      margin: .5rem;
+      color: var(--muted);
+    }
+
+    .player-note {
+      margin: .75rem 0 0;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .site-footer {
+      padding-block: 1rem;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: .9rem;
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to lesson</a>
+
+  <header class="site-header">
+    <div class="layout header-inner">
+      <a class="brand" href="./">
+        <!-- To use your own logo, replace the span with:
+        <img class="brand-logo" src="./assets/logo.svg" alt="">
+        -->
+        <span class="logo-placeholder" aria-hidden="true">LH</span>
+        <span>Your Learning Hub</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content" class="layout" tabindex="-1">
+    <header class="lesson-header">
+      <p class="label">Interactive lesson</p>
+      <h1>Physics: Mass, Weight and Density</h1>
+    </header>
+
+    <section id="presentation" aria-label="Interactive physics lesson">
+      <div class="player-card">
+        <p id="player-status" role="status">Loading lesson…</p>
+        <noscript>This lesson requires JavaScript to play.</noscript>
+        <div id="h5p-container"></div>
+      </div>
+      <p class="player-note">
+        Use the player controls to navigate the lesson.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="layout">Your Learning Hub</div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/h5p-standalone@latest/dist/main.bundle.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', async () => {
+      const status = document.getElementById('player-status');
+      const container = document.getElementById('h5p-container');
+
+      try {
+        await new window.H5PStandalone.H5P(container, {
+          h5pJsonPath: './physics/mass-weight-and-density',
+          frameJs: 'https://cdn.jsdelivr.net/npm/h5p-standalone@latest/dist/frame.bundle.js',
+          frameCss: 'https://cdn.jsdelivr.net/npm/h5p-standalone@latest/dist/styles/h5p.css'
+        });
+        status.hidden = true;
+      } catch (error) {
+        status.textContent = 'The lesson could not load. Try refreshing the page.';
+        console.error('H5P player failed to load:', error);
+      }
+    });
+  </script>
+</body>
+</html>

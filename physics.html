@@ -3,212 +3,182 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Physics: Forces and Motion | Your Learning Hub</title>
+  <title>Physics Chapters | Online Cambridge School</title>
 
   <style>
     :root {
-      --brand: #2345a5;
-      --brand-light: #eaf0ff;
-      --page-bg: #f4f7fc;
-      --surface: #ffffff;
+      --background: #f4f7fc;
+      --surface: #fff;
       --text: #17233b;
       --muted: #465571;
+      --accent: #2345a5;
       --border: #d9e2ef;
-      --page-width: 72rem;
     }
 
-    *, *::before, *::after { box-sizing: border-box; }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
       min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      background: var(--page-bg);
+      background: var(--background);
       color: var(--text);
-      font: 1rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+      font: 1rem/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
     }
 
-    a { color: var(--brand); }
-
-    a:focus-visible {
-      outline: 3px solid var(--brand);
-      outline-offset: 4px;
-    }
-
-    .layout {
-      width: min(var(--page-width), calc(100% - 2rem));
+    .container {
+      width: min(60rem, calc(100% - 2rem));
       margin-inline: auto;
     }
 
-    .skip-link {
-      position: absolute;
-      inset: .5rem auto auto 1rem;
-      z-index: 10;
-      padding: .5rem 1rem;
-      background: var(--surface);
-      transform: translateY(-150%);
-    }
-
-    .skip-link:focus { transform: translateY(0); }
-
     .site-header {
+      padding-block: 1rem;
       background: var(--surface);
       border-bottom: 1px solid var(--border);
     }
 
-    .header-inner {
-      padding-block: .9rem;
-    }
-
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: .75rem;
-      color: var(--text);
-      font-weight: 750;
-      text-decoration: none;
-    }
-
-    .logo-placeholder {
-      display: grid;
-      place-items: center;
-      flex: 0 0 auto;
-      width: 2.5rem;
-      height: 2.5rem;
-      border-radius: .65rem;
-      background: var(--brand);
-      color: #fff;
-    }
-
-    .brand-logo {
+    .school-name {
       display: block;
-      width: auto;
-      height: 2.5rem;
-      max-width: 8rem;
-      object-fit: contain;
+      font-size: 1.25rem;
+    }
+
+    .school-level,
+    .topic-description {
+      color: var(--muted);
     }
 
     main {
-      flex: 1;
-      padding-block: clamp(1.5rem, 5vw, 3.5rem);
+      padding-block: clamp(1.5rem, 5vw, 3rem);
     }
 
-    .lesson-header { margin-bottom: 1.25rem; }
+    .back-link { color: var(--accent); }
 
-    .label {
-      display: inline-block;
-      margin: 0 0 .65rem;
-      padding: .2rem .7rem;
-      border-radius: 999px;
-      background: var(--brand-light);
-      color: var(--brand);
+    h1 {
+      margin: .75rem 0 1.75rem;
+      font-size: clamp(1.8rem, 5vw, 2.75rem);
+      line-height: 1.15;
+    }
+
+    .chapter {
+      padding: clamp(1rem, 3vw, 1.5rem);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      background: var(--surface);
+    }
+
+    .chapter-number {
+      margin: 0 0 .25rem;
+      color: var(--accent);
       font-size: .875rem;
       font-weight: 700;
     }
 
-    h1 {
+    h2 {
+      margin: 0 0 1rem;
+      font-size: 1.35rem;
+    }
+
+    .topic-list {
+      display: grid;
+      gap: .75rem;
       margin: 0;
-      font-size: clamp(1.75rem, 4vw, 2.75rem);
-      line-height: 1.15;
-      letter-spacing: -.025em;
+      padding: 0;
+      list-style: none;
     }
 
-    .lesson-intro {
-      max-width: 65ch;
-      margin: .65rem 0 0;
-      color: var(--muted);
-    }
-
-    .player-card {
-      padding: clamp(.5rem, 2vw, 1.25rem);
+    .topic-link {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      align-items: center;
+      gap: clamp(.5rem, 3vw, 1rem);
+      padding: clamp(.75rem, 2vw, 1rem);
       border: 1px solid var(--border);
-      border-radius: 1rem;
-      background: var(--surface);
-      box-shadow: 0 .6rem 1.8rem rgba(23, 35, 59, .08);
+      border-radius: .85rem;
+      background: #f8faff;
+      color: var(--text);
+      text-decoration: none;
     }
 
-    #h5p-container { width: 100%; }
-
-    #player-status {
-      margin: .5rem;
-      color: var(--muted);
+    .topic-link:hover {
+      border-color: #9cb1e8;
+      background: #eef3ff;
     }
 
-    .player-note {
-      margin: .75rem 0 0;
-      color: var(--muted);
+    .topic-link:hover .topic-title { text-decoration: underline; }
+
+    a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .book-picture {
+      display: block;
+      width: clamp(2.75rem, 8vw, 4rem);
+      height: auto;
+    }
+
+    .topic-title {
+      margin: 0;
+      font-size: clamp(1rem, 3vw, 1.2rem);
+      line-height: 1.3;
+    }
+
+    .topic-description {
+      margin: .2rem 0 0;
       font-size: .9rem;
     }
 
-    .site-footer {
-      padding-block: 1rem;
-      border-top: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--muted);
-      font-size: .9rem;
+    .arrow {
+      color: var(--accent);
+      font-size: 1.25rem;
     }
   </style>
 </head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to lesson</a>
 
+<body>
   <header class="site-header">
-    <div class="layout header-inner">
-      <a class="brand" href="./">
-        <!-- To use your own logo, replace the span with:
-        <img class="brand-logo" src="./assets/logo.svg" alt="">
-        -->
-        <span class="logo-placeholder" aria-hidden="true">LH</span>
-        <span>Your Learning Hub</span>
-      </a>
+    <div class="container">
+      <strong class="school-name">Online Cambridge School</strong>
+      <span class="school-level">IGCSE</span>
     </div>
   </header>
 
-  <main id="main-content" class="layout" tabindex="-1">
-    <header class="lesson-header">
-      <p class="label">Interactive lesson</p>
-      <h1>Physics: Forces and Motion</h1>
-      <p class="lesson-intro">
-        Explore the differences between speed, velocity, and acceleration,
-        then check your understanding with interactive activities.
-      </p>
-    </header>
+  <main class="container">
+    <a class="back-link" href="./index.html">&larr; All subjects</a>
+    <h1>Physics Chapters</h1>
 
-    <section id="presentation" aria-label="Interactive physics lesson">
-      <div class="player-card">
-        <p id="player-status" role="status">Loading lesson…</p>
-        <noscript>This lesson requires JavaScript to play.</noscript>
-        <div id="h5p-container"></div>
-      </div>
-      <p class="player-note">
-        Use the player controls to navigate the lesson.
-      </p>
+    <section class="chapter" aria-labelledby="chapter-1">
+      <p class="chapter-number">Chapter 1</p>
+      <h2 id="chapter-1">Motion, Forces and Energy</h2>
+
+      <ul class="topic-list">
+        <li>
+          <a class="topic-link" href="./mass-weight-and-density.html">
+            <svg class="book-picture" viewBox="0 0 64 64"
+                 aria-hidden="true" focusable="false">
+              <rect width="64" height="64" rx="14" fill="#e6eeff"/>
+              <path d="M32 18c-6-5-14-6-22-3v31c8-3 16-2 22 3
+                       6-5 14-6 22-3V15c-8-3-16-2-22 3Z"
+                    fill="#fff" stroke="#2345a5" stroke-width="2.5"
+                    stroke-linejoin="round"/>
+              <path d="M32 18v31M16 23c4-1 8 0 11 2m-11 6c4-1 8 0 11 2
+                       m21-10c-4-1-8 0-11 2m11 6c-4-1-8 0-11 2"
+                    fill="none" stroke="#2345a5" stroke-width="2"
+                    stroke-linecap="round"/>
+            </svg>
+
+            <div>
+              <h3 class="topic-title">Mass Weight and Density</h3>
+              <p class="topic-description">Interactive lesson</p>
+            </div>
+
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        <!-- Add more topic list items here. -->
+      </ul>
     </section>
+
+    <!-- Add more chapter sections here. Use a unique heading ID for each chapter. -->
   </main>
-
-  <footer class="site-footer">
-    <div class="layout">Your Learning Hub</div>
-  </footer>
-
-  <script src="https://cdn.jsdelivr.net/npm/h5p-standalone@latest/dist/main.bundle.js" defer></script>
-  <script>
-    document.addEventListener('DOMContentLoaded', async () => {
-      const status = document.getElementById('player-status');
-      const container = document.getElementById('h5p-container');
-
-      try {
-        await new window.H5PStandalone.H5P(container, {
-          h5pJsonPath: './Physics',
-          frameJs: 'https://cdn.jsdelivr.net/npm/h5p-standalone@latest/dist/frame.bundle.js',
-          frameCss: 'https://cdn.jsdelivr.net/npm/h5p-standalone@latest/dist/styles/h5p.css'
-        });
-        status.hidden = true;
-      } catch (error) {
-        status.textContent = 'The lesson could not load. Try refreshing the page.';
-        console.error('H5P player failed to load:', error);
-      }
-    });
-  </script>
 </body>
 </html>
