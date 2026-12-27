@@ -181,24 +181,12 @@
     <div class="layout">Your Learning Hub</div>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/h5p-standalone@latest/dist/main.bundle.js" defer></script>
-  <script>
-    document.addEventListener('DOMContentLoaded', async () => {
-      const status = document.getElementById('player-status');
-      const container = document.getElementById('h5p-container');
-
-      try {
-        await new window.H5PStandalone.H5P(container, {
-          h5pJsonPath: './physics/electromagnetic-spectrum',
-          frameJs: 'https://cdn.jsdelivr.net/npm/h5p-standalone@latest/dist/frame.bundle.js',
-          frameCss: 'https://cdn.jsdelivr.net/npm/h5p-standalone@latest/dist/styles/h5p.css'
-        });
-        status.hidden = true;
-      } catch (error) {
-        status.textContent = 'The lesson could not load. Try refreshing the page.';
-        console.error('H5P player failed to load:', error);
-      }
-    });
-  </script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="./assets/tracking/config.js"></script>
+  <script src="./assets/tracking/courses.js"></script>
+  <script src="./assets/tracking/auth.js"></script>
+  <script src="./assets/tracking/api.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/h5p-standalone@3.8.0/dist/main.bundle.js" defer></script>
+  <script src="./assets/tracking/h5p-bridge.js" defer data-course-slug="electromagnetic-spectrum"></script>
 </body>
 </html>

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Course reports | Your Learning Hub</title>
+  <link rel="stylesheet" href="./assets/tracking/common.css">
+  <style>
+    .toolbar { display: flex; flex-wrap: wrap; gap: 1rem; align-items: end; }
+    .toolbar p { flex: 1; min-width: 12rem; margin: 0; }
+    .table-wrap { overflow-x: auto; margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="layout" style="max-width: 64rem;">
+    <nav class="nav">
+      <a href="./physics.html">Physics</a>
+      <a href="./assign.html">Assign learners</a>
+      <button type="button" class="secondary" id="sign-out">Sign out</button>
+    </nav>
+
+    <div class="card">
+      <h1>Course completion report</h1>
+      <p class="muted" id="user-line">Loading…</p>
+
+      <form class="toolbar" id="report-form">
+        <p>
+          <label for="course">Course</label>
+          <select id="course" name="course" required></select>
+        </p>
+        <button type="submit">Load report</button>
+      </form>
+
+      <p id="report-message" class="message error" hidden></p>
+
+      <div class="table-wrap">
+        <table id="report-table" hidden>
+          <thead>
+            <tr>
+              <th>Learner</th>
+              <th>Assignment</th>
+              <th>Score</th>
+              <th>Completed</th>
+              <th>Finished</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="./assets/tracking/config.js"></script>
+  <script src="./assets/tracking/auth.js"></script>
+  <script src="./assets/tracking/api.js"></script>
+  <script>
+    async function requireReporter() {
+      await window.LearningAuth.requireSession("./dashboard.html");
+      const profile = await window.LearningAuth.getProfile();
+      if (!profile || (profile.role !== "reporter" && profile.role !== "admin")) {
+        window.location.href = "./login.html?redirect=" +
+          encodeURIComponent("./dashboard.html");
+        return null;
+      }
+      return profile;
+    }
+
+    function formatScore(row) {
+      if (row.score == null || row.max_score == null) return "—";
+      return `${row.score} / ${row.max_score}`;
+    }
+
+    document.getElementById("sign-out").addEventListener("click", async () => {
+      await window.LearningAuth.signOut();
+      window.location.href = "./login.html";
+    });
+
+    (async () => {
+      const profile = await requireReporter();
+      if (!profile) return;
+
+      document.getElementById("user-line").textContent =
+        `Signed in as ${profile.email} (${profile.role})`;
+
+      const select = document.getElementById("course");
+      const courses = await window.LearningApi.listCourses();
+      for (const c of courses) {
+        const opt = document.createElement("option");
+        opt.value = c.slug;
+        opt.textContent = c.title;
+        select.appendChild(opt);
+      }
+
+      const params = new URLSearchParams(window.location.search);
+      if (params.get("course")) {
+        select.value = params.get("course");
+      }
+
+      document.getElementById("report-form").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const slug = select.value;
+        const msg = document.getElementById("report-message");
+        const table = document.getElementById("report-table");
+        const tbody = table.querySelector("tbody");
+        msg.hidden = true;
+        tbody.innerHTML = "";
+
+        try {
+          const report = await window.LearningApi.fetchCourseReport(slug);
+          for (const row of report.rows) {
+            const tr = document.createElement("tr");
+            tr.innerHTML = `
+              <td>${row.email}</td>
+              <td>${row.assignment_status}</td>
+              <td>${formatScore(row)}</td>
+              <td>${row.completed ? "Yes" : "No"}</td>
+              <td>${row.finished_at ? new Date(row.finished_at).toLocaleString() : "—"}</td>
+            `;
+            tbody.appendChild(tr);
+          }
+          table.hidden = report.rows.length === 0;
+          if (report.rows.length === 0) {
+            msg.textContent = "No assignees yet for this course.";
+            msg.className = "message muted";
+            msg.hidden = false;
+          }
+          history.replaceState(null, "", `?course=${encodeURIComponent(slug)}`);
+        } catch (err) {
+          msg.textContent = err.message || "Failed to load report";
+          msg.hidden = false;
+          table.hidden = true;
+        }
+      });
+
+      if (select.value) {
+        document.getElementById("report-form").requestSubmit();
+      }
+    })();
+  </script>
+</body>
+</html>

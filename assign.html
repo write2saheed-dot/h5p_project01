@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Assign learners | Your Learning Hub</title>
+  <link rel="stylesheet" href="./assets/tracking/common.css">
+</head>
+<body>
+  <div class="layout">
+    <nav class="nav">
+      <a href="./dashboard.html">Reports</a>
+      <a href="./physics.html">Physics</a>
+      <button type="button" class="secondary" id="sign-out">Sign out</button>
+    </nav>
+
+    <div class="card">
+      <h1>Assign learners to a course</h1>
+      <p class="muted">Enter one email per line. Learners receive access after signing in with that address.</p>
+
+      <form id="assign-form">
+        <p>
+          <label for="course">Course</label>
+          <select id="course" name="course" required></select>
+        </p>
+        <p>
+          <label for="emails">Learner emails</label>
+          <textarea id="emails" name="emails" placeholder="learner1@school.example&#10;learner2@school.example" required></textarea>
+        </p>
+        <button type="submit">Assign</button>
+      </form>
+
+      <p id="assign-message" class="message" hidden role="status"></p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="./assets/tracking/config.js"></script>
+  <script src="./assets/tracking/auth.js"></script>
+  <script src="./assets/tracking/api.js"></script>
+  <script>
+    async function requireReporter() {
+      await window.LearningAuth.requireSession("./assign.html");
+      const profile = await window.LearningAuth.getProfile();
+      if (!profile || (profile.role !== "reporter" && profile.role !== "admin")) {
+        window.location.href = "./login.html?redirect=" +
+          encodeURIComponent("./assign.html");
+        return null;
+      }
+      return profile;
+    }
+
+    document.getElementById("sign-out").addEventListener("click", async () => {
+      await window.LearningAuth.signOut();
+      window.location.href = "./login.html";
+    });
+
+    (async () => {
+      const profile = await requireReporter();
+      if (!profile) return;
+
+      const select = document.getElementById("course");
+      const courses = await window.LearningApi.listCourses();
+      for (const c of courses) {
+        const opt = document.createElement("option");
+        opt.value = c.slug;
+        opt.textContent = c.title;
+        select.appendChild(opt);
+      }
+
+      document.getElementById("assign-form").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const msg = document.getElementById("assign-message");
+        msg.hidden = true;
+
+        const slug = select.value;
+        const emails = document.getElementById("emails").value
+          .split(/[\n,;]+/)
+          .map((s) => s.trim())
+          .filter(Boolean);
+
+        try {
+          const result = await window.LearningApi.postAssignments(slug, emails);
+          msg.textContent = `Assigned ${result.count} learner(s) to ${result.course.title}.`;
+          msg.className = "message success";
+          msg.hidden = false;
+          document.getElementById("emails").value = "";
+        } catch (err) {
+          msg.textContent = err.message || "Assignment failed";
+          msg.className = "message error";
+          msg.hidden = false;
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
