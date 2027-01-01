@@ -1,1 +1,666 @@
-{"showCoverPage":false,"bookCover":{"coverDescription":"<p style=\"text-align: center;\"></p>"},"chapters":[{"library":"H5P.Column 1.22","params":{"content":[{"content":{"library":"H5P.AdvancedText 1.1","params":{"text":"<h2>Force</h2><p><strong>Force:</strong> A push or pull that can change speed, direction or shape of an object. Vector. Unit newton (N). Measured with a newton meter.</p><p><strong>Resultant force:</strong> Single force equivalent to all forces acting together. If resultant force is zero, object stays at rest or moves at constant velocity.</p><p><strong>Friction:</strong> Force opposing motion between surfaces in contact, acts opposite to movement.</p><h2>Newton's Second Law F = m × a</h2><p><strong>Formula: F = m × a</strong></p><p>F = resultant force (N), m = mass (kg), a = acceleration (m/s²).</p><p><strong>Rearranged: m = F / a</strong> and <strong>a = F / m</strong></p>"},"subContentId":"0e5ebaf0-0b82-4c72-a41f-64789d82fe45","metadata":{"contentType":"Text","license":"U","title":"Text"}},"useSeparator":"auto"},{"content":{"library":"H5P.QuestionSet 1.21","params":{"introPage":{"showIntroPage":false,"startButtonText":"Start Quiz"},"progressType":"dots","passPercentage":50,"questions":[{"library":"H5P.MultiChoice 1.16","params":{"media":{"disableImageZooming":false},"question":"<p>What is a force?</p>","answers":[{"text":"<div>Push or pull that can change motion or shape</div>","correct":true,"tipsAndFeedback":{"chosenFeedback":"<div>Correct. Force can change speed, direction or shape, unit newton.</div>"}},{"text":"<div>Amount of matter in an object</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. That is mass in kg.</div>"}},{"text":"<div>Distance travelled per second</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. That is speed in m/s.</div>"}}],"overallFeedback":[{"from":0,"to":100}],"UI":{"checkAnswerButton":"Check","submitAnswerButton":"Submit","showSolutionButton":"Show solution","tryAgainButton":"Retry","tipsLabel":"Show tip","scoreBarLabel":"You got :num out of :total points","tipAvailable":"Tip available","feedbackAvailable":"Feedback available","readFeedback":"Read feedback","wrongAnswer":"Wrong answer","correctAnswer":"Correct answer","shouldCheck":"Should have been checked","shouldNotCheck":"Should not have been checked","noInput":"Please answer before viewing the solution","a11yCheck":"Check the answers. The responses will be marked as correct, incorrect, or unanswered.","a11yShowSolution":"Show the solution. The task will be marked with its correct solution.","a11yRetry":"Retry the task. Reset all responses and start the task over again."},"behaviour":{"enableRetry":true,"enableSolutionsButton":true,"enableCheckButton":true,"type":"auto","singlePoint":false,"randomAnswers":true,"showSolutionsRequiresInput":true,"confirmCheckDialog":false,"confirmRetryDialog":false,"autoCheck":false,"passPercentage":100,"showScorePoints":true},"confirmCheck":{"header":"Finish ?","body":"Are you sure you wish to finish ?","cancelLabel":"Cancel","confirmLabel":"Finish"},"confirmRetry":{"header":"Retry ?","body":"Are you sure you wish to retry ?","cancelLabel":"Cancel","confirmLabel":"Confirm"}},"subContentId":"73f3dfab-de30-43c6-98cb-4d3df1f31976","metadata":{"contentType":"Multiple Choice","license":"U","title":"Force 1"}},{"library":"H5P.MultiChoice 1.16","params":{"media":{"disableImageZooming":false},"question":"<p>Resultant force is zero. Object moving will:</p>","answers":[{"text":"<div>Continue at constant velocity</div>","correct":true,"tipsAndFeedback":{"chosenFeedback":"<div>Correct. No resultant force means no acceleration, velocity unchanged.</div>"}},{"text":"<div>Stop immediately</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. Stopping needs resultant force opposite motion.</div>"}},{"text":"<div>Accelerate faster</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. Acceleration needs resultant force F = m × a.</div>"}}],"overallFeedback":[{"from":0,"to":100}],"UI":{"checkAnswerButton":"Check","submitAnswerButton":"Submit","showSolutionButton":"Show solution","tryAgainButton":"Retry","tipsLabel":"Show tip","scoreBarLabel":"You got :num out of :total points","tipAvailable":"Tip available","feedbackAvailable":"Feedback available","readFeedback":"Read feedback","wrongAnswer":"Wrong answer","correctAnswer":"Correct answer","shouldCheck":"Should have been checked","shouldNotCheck":"Should not have been checked","noInput":"Please answer before viewing the solution","a11yCheck":"Check the answers. The responses will be marked as correct, incorrect, or unanswered.","a11yShowSolution":"Show the solution. The task will be marked with its correct solution.","a11yRetry":"Retry the task. Reset all responses and start the task over again."},"behaviour":{"enableRetry":true,"enableSolutionsButton":true,"enableCheckButton":true,"type":"auto","singlePoint":false,"randomAnswers":true,"showSolutionsRequiresInput":true,"confirmCheckDialog":false,"confirmRetryDialog":false,"autoCheck":false,"passPercentage":100,"showScorePoints":true},"confirmCheck":{"header":"Finish ?","body":"Are you sure you wish to finish ?","cancelLabel":"Cancel","confirmLabel":"Finish"},"confirmRetry":{"header":"Retry ?","body":"Are you sure you wish to retry ?","cancelLabel":"Cancel","confirmLabel":"Confirm"}},"subContentId":"fe614606-6425-4e68-9ebc-d407ca576f7c","metadata":{"contentType":"Multiple Choice","license":"U","title":"Force 2"}},{"library":"H5P.MultiChoice 1.16","params":{"media":{"disableImageZooming":false},"question":"<p>m = 4 kg, a = 3 m/s². Resultant force F?</p>","answers":[{"text":"<div>12 N</div>","correct":true,"tipsAndFeedback":{"chosenFeedback":"<div>Correct. F = m × a = 4 × 3 = 12 N.</div>"}},{"text":"<div>7 N</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. You added. Multiply m × a.</div>"}},{"text":"<div>1.33 N</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. You divided. For F multiply.</div>"}}],"overallFeedback":[{"from":0,"to":100}],"UI":{"checkAnswerButton":"Check","submitAnswerButton":"Submit","showSolutionButton":"Show solution","tryAgainButton":"Retry","tipsLabel":"Show tip","scoreBarLabel":"You got :num out of :total points","tipAvailable":"Tip available","feedbackAvailable":"Feedback available","readFeedback":"Read feedback","wrongAnswer":"Wrong answer","correctAnswer":"Correct answer","shouldCheck":"Should have been checked","shouldNotCheck":"Should not have been checked","noInput":"Please answer before viewing the solution","a11yCheck":"Check the answers. The responses will be marked as correct, incorrect, or unanswered.","a11yShowSolution":"Show the solution. The task will be marked with its correct solution.","a11yRetry":"Retry the task. Reset all responses and start the task over again."},"behaviour":{"enableRetry":true,"enableSolutionsButton":true,"enableCheckButton":true,"type":"auto","singlePoint":false,"randomAnswers":true,"showSolutionsRequiresInput":true,"confirmCheckDialog":false,"confirmRetryDialog":false,"autoCheck":false,"passPercentage":100,"showScorePoints":true},"confirmCheck":{"header":"Finish ?","body":"Are you sure you wish to finish ?","cancelLabel":"Cancel","confirmLabel":"Finish"},"confirmRetry":{"header":"Retry ?","body":"Are you sure you wish to retry ?","cancelLabel":"Cancel","confirmLabel":"Confirm"}},"subContentId":"da8eeec3-e255-4579-abd7-f0c25c75a3db","metadata":{"contentType":"Multiple Choice","license":"U","title":"Force 3"}},{"library":"H5P.MultiChoice 1.16","params":{"media":{"disableImageZooming":false},"question":"<p>F = 60 N, m = 12 kg. Acceleration a?</p>","answers":[{"text":"<div>5 m/s²</div>","correct":true,"tipsAndFeedback":{"chosenFeedback":"<div>Correct. a = F / m = 60 / 12 = 5 m/s².</div>"}},{"text":"<div>720 m/s²</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. You multiplied. Divide F by m.</div>"}},{"text":"<div>48 m/s²</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. You subtracted.</div>"}}],"overallFeedback":[{"from":0,"to":100}],"UI":{"checkAnswerButton":"Check","submitAnswerButton":"Submit","showSolutionButton":"Show solution","tryAgainButton":"Retry","tipsLabel":"Show tip","scoreBarLabel":"You got :num out of :total points","tipAvailable":"Tip available","feedbackAvailable":"Feedback available","readFeedback":"Read feedback","wrongAnswer":"Wrong answer","correctAnswer":"Correct answer","shouldCheck":"Should have been checked","shouldNotCheck":"Should not have been checked","noInput":"Please answer before viewing the solution","a11yCheck":"Check the answers. The responses will be marked as correct, incorrect, or unanswered.","a11yShowSolution":"Show the solution. The task will be marked with its correct solution.","a11yRetry":"Retry the task. Reset all responses and start the task over again."},"behaviour":{"enableRetry":true,"enableSolutionsButton":true,"enableCheckButton":true,"type":"auto","singlePoint":false,"randomAnswers":true,"showSolutionsRequiresInput":true,"confirmCheckDialog":false,"confirmRetryDialog":false,"autoCheck":false,"passPercentage":100,"showScorePoints":true},"confirmCheck":{"header":"Finish ?","body":"Are you sure you wish to finish ?","cancelLabel":"Cancel","confirmLabel":"Finish"},"confirmRetry":{"header":"Retry ?","body":"Are you sure you wish to retry ?","cancelLabel":"Cancel","confirmLabel":"Confirm"}},"subContentId":"1ba176bc-311d-47b7-a050-67f9ab253263","metadata":{"contentType":"Multiple Choice","license":"U","title":"Force 4"}},{"library":"H5P.MultiChoice 1.16","params":{"media":{"disableImageZooming":false},"question":"<p>F = 40 N, a = 8 m/s². Mass m?</p>","answers":[{"text":"<div>5 kg</div>","correct":true,"tipsAndFeedback":{"chosenFeedback":"<div>Correct. m = F / a = 40 / 8 = 5 kg.</div>"}},{"text":"<div>320 kg</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. You multiplied.</div>"}},{"text":"<div>32 kg</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. You subtracted.</div>"}}],"overallFeedback":[{"from":0,"to":100}],"UI":{"checkAnswerButton":"Check","submitAnswerButton":"Submit","showSolutionButton":"Show solution","tryAgainButton":"Retry","tipsLabel":"Show tip","scoreBarLabel":"You got :num out of :total points","tipAvailable":"Tip available","feedbackAvailable":"Feedback available","readFeedback":"Read feedback","wrongAnswer":"Wrong answer","correctAnswer":"Correct answer","shouldCheck":"Should have been checked","shouldNotCheck":"Should not have been checked","noInput":"Please answer before viewing the solution","a11yCheck":"Check the answers. The responses will be marked as correct, incorrect, or unanswered.","a11yShowSolution":"Show the solution. The task will be marked with its correct solution.","a11yRetry":"Retry the task. Reset all responses and start the task over again."},"behaviour":{"enableRetry":true,"enableSolutionsButton":true,"enableCheckButton":true,"type":"auto","singlePoint":false,"randomAnswers":true,"showSolutionsRequiresInput":true,"confirmCheckDialog":false,"confirmRetryDialog":false,"autoCheck":false,"passPercentage":100,"showScorePoints":true},"confirmCheck":{"header":"Finish ?","body":"Are you sure you wish to finish ?","cancelLabel":"Cancel","confirmLabel":"Finish"},"confirmRetry":{"header":"Retry ?","body":"Are you sure you wish to retry ?","cancelLabel":"Cancel","confirmLabel":"Confirm"}},"subContentId":"e56c30a4-f087-491c-8b97-1b7b4d6d8ad1","metadata":{"contentType":"Multiple Choice","license":"U","title":"Force 5"}},{"library":"H5P.MultiChoice 1.16","params":{"media":{"disableImageZooming":false},"question":"<p>Push 100 N forward, friction 30 N backward. Resultant force?</p>","answers":[{"text":"<div>70 N forward</div>","correct":true,"tipsAndFeedback":{"chosenFeedback":"<div>Correct. Opposite forces subtract: 100 - 30 = 70 N forward.</div>"}},{"text":"<div>130 N forward</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. Friction opposes, so subtract, do not add.</div>"}},{"text":"<div>0 N</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. Forces are not equal, resultant is not zero.</div>"}}],"overallFeedback":[{"from":0,"to":100}],"UI":{"checkAnswerButton":"Check","submitAnswerButton":"Submit","showSolutionButton":"Show solution","tryAgainButton":"Retry","tipsLabel":"Show tip","scoreBarLabel":"You got :num out of :total points","tipAvailable":"Tip available","feedbackAvailable":"Feedback available","readFeedback":"Read feedback","wrongAnswer":"Wrong answer","correctAnswer":"Correct answer","shouldCheck":"Should have been checked","shouldNotCheck":"Should not have been checked","noInput":"Please answer before viewing the solution","a11yCheck":"Check the answers. The responses will be marked as correct, incorrect, or unanswered.","a11yShowSolution":"Show the solution. The task will be marked with its correct solution.","a11yRetry":"Retry the task. Reset all responses and start the task over again."},"behaviour":{"enableRetry":true,"enableSolutionsButton":true,"enableCheckButton":true,"type":"auto","singlePoint":false,"randomAnswers":true,"showSolutionsRequiresInput":true,"confirmCheckDialog":false,"confirmRetryDialog":false,"autoCheck":false,"passPercentage":100,"showScorePoints":true},"confirmCheck":{"header":"Finish ?","body":"Are you sure you wish to finish ?","cancelLabel":"Cancel","confirmLabel":"Finish"},"confirmRetry":{"header":"Retry ?","body":"Are you sure you wish to retry ?","cancelLabel":"Cancel","confirmLabel":"Confirm"}},"subContentId":"f8c6d85e-f27c-41db-8bc9-c53183b3e664","metadata":{"contentType":"Multiple Choice","license":"U","title":"Force 6"}},{"library":"H5P.MultiChoice 1.16","params":{"media":{"disableImageZooming":false},"question":"<p>Same force applied to larger mass. Acceleration will be:</p>","answers":[{"text":"<div>Smaller</div>","correct":true,"tipsAndFeedback":{"chosenFeedback":"<div>Correct. a = F / m, larger m gives smaller a.</div>"}},{"text":"<div>Larger</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. Larger mass is harder to accelerate.</div>"}},{"text":"<div>Same</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. Acceleration depends on mass.</div>"}}],"overallFeedback":[{"from":0,"to":100}],"UI":{"checkAnswerButton":"Check","submitAnswerButton":"Submit","showSolutionButton":"Show solution","tryAgainButton":"Retry","tipsLabel":"Show tip","scoreBarLabel":"You got :num out of :total points","tipAvailable":"Tip available","feedbackAvailable":"Feedback available","readFeedback":"Read feedback","wrongAnswer":"Wrong answer","correctAnswer":"Correct answer","shouldCheck":"Should have been checked","shouldNotCheck":"Should not have been checked","noInput":"Please answer before viewing the solution","a11yCheck":"Check the answers. The responses will be marked as correct, incorrect, or unanswered.","a11yShowSolution":"Show the solution. The task will be marked with its correct solution.","a11yRetry":"Retry the task. Reset all responses and start the task over again."},"behaviour":{"enableRetry":true,"enableSolutionsButton":true,"enableCheckButton":true,"type":"auto","singlePoint":false,"randomAnswers":true,"showSolutionsRequiresInput":true,"confirmCheckDialog":false,"confirmRetryDialog":false,"autoCheck":false,"passPercentage":100,"showScorePoints":true},"confirmCheck":{"header":"Finish ?","body":"Are you sure you wish to finish ?","cancelLabel":"Cancel","confirmLabel":"Finish"},"confirmRetry":{"header":"Retry ?","body":"Are you sure you wish to retry ?","cancelLabel":"Cancel","confirmLabel":"Confirm"}},"subContentId":"5d3bde16-3366-4968-a3bf-bccf4e7d790b","metadata":{"contentType":"Multiple Choice","license":"U","title":"Force 7"}},{"library":"H5P.MultiChoice 1.16","params":{"media":{"disableImageZooming":false},"question":"<p>Mass 500 g, a = 4 m/s². Force?</p>","answers":[{"text":"<div>2 N</div>","correct":true,"tipsAndFeedback":{"chosenFeedback":"<div>Correct. Convert 500 g = 0.5 kg, F = 0.5 × 4 = 2 N.</div>"}},{"text":"<div>2000 N</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. You used grams as kg.</div>"}},{"text":"<div>20 N</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. That is for 5 kg.</div>"}}],"overallFeedback":[{"from":0,"to":100}],"UI":{"checkAnswerButton":"Check","submitAnswerButton":"Submit","showSolutionButton":"Show solution","tryAgainButton":"Retry","tipsLabel":"Show tip","scoreBarLabel":"You got :num out of :total points","tipAvailable":"Tip available","feedbackAvailable":"Feedback available","readFeedback":"Read feedback","wrongAnswer":"Wrong answer","correctAnswer":"Correct answer","shouldCheck":"Should have been checked","shouldNotCheck":"Should not have been checked","noInput":"Please answer before viewing the solution","a11yCheck":"Check the answers. The responses will be marked as correct, incorrect, or unanswered.","a11yShowSolution":"Show the solution. The task will be marked with its correct solution.","a11yRetry":"Retry the task. Reset all responses and start the task over again."},"behaviour":{"enableRetry":true,"enableSolutionsButton":true,"enableCheckButton":true,"type":"auto","singlePoint":false,"randomAnswers":true,"showSolutionsRequiresInput":true,"confirmCheckDialog":false,"confirmRetryDialog":false,"autoCheck":false,"passPercentage":100,"showScorePoints":true},"confirmCheck":{"header":"Finish ?","body":"Are you sure you wish to finish ?","cancelLabel":"Cancel","confirmLabel":"Finish"},"confirmRetry":{"header":"Retry ?","body":"Are you sure you wish to retry ?","cancelLabel":"Cancel","confirmLabel":"Confirm"}},"subContentId":"9976f3ea-ea9f-46a5-b01d-73c5b42e7477","metadata":{"contentType":"Multiple Choice","license":"U","title":"Force 8"}}],"texts":{"prevButton":"Previous question","previous":"Previous","nextButton":"Next question","next":"Next","finishButton":"Finish","submitButton":"Submit","textualProgress":"Question: @current of @total questions","jumpToQuestion":"Question %d of %total","questionLabel":"Question","readSpeakerProgress":"Question @current of @total","unansweredText":"Unanswered","answeredText":"Answered","currentQuestionText":"Current question","navigationLabel":"Questions","questionSetInstruction":"Choose question to display","noQuestionAdded":"No question has been added"},"disableBackwardsNavigation":false,"randomQuestions":false,"endGame":{"showResultPage":true,"showSolutionButton":true,"showRetryButton":true,"noResultMessage":"Finished","message":"Results","amountCorrect":"@finals of @totals correct","scoreBarLabel":"You got @finals out of @totals points","scoreHeader":"Score","overallFeedback":[{"from":0,"to":100}],"oldFeedback":{},"solutionButtonText":"Show solution","retryButtonText":"Retry","finishButtonText":"Finish","submitButtonText":"Submit","showAnimations":false,"skippable":false,"skipButtonText":"Skip video"},"override":{"checkButton":true}},"subContentId":"3e658ac9-1b42-438e-a898-bf806346cc6a","metadata":{"contentType":"Question Set","license":"U","title":"Multiple Choice Questions: Force and F = m × a"}},"useSeparator":"auto"},{"content":{"library":"H5P.QuestionSet 1.21","params":{"introPage":{"showIntroPage":false,"startButtonText":"Start Quiz"},"progressType":"dots","passPercentage":50,"questions":[{"library":"H5P.MultiChoice 1.16","params":{"media":{"disableImageZooming":false},"question":"<p>True or False: If resultant force is zero, a moving object must stop.</p>","answers":[{"text":"<div>True</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong, False. No resultant force means constant velocity, not stopping.</div>"}},{"text":"<div>False</div>","correct":true,"tipsAndFeedback":{"chosenFeedback":"<div>Correct, False. It continues at constant velocity.</div>"}}],"overallFeedback":[{"from":0,"to":100}],"UI":{"checkAnswerButton":"Check","submitAnswerButton":"Submit","showSolutionButton":"Show solution","tryAgainButton":"Retry","tipsLabel":"Show tip","scoreBarLabel":"You got :num out of :total points","tipAvailable":"Tip available","feedbackAvailable":"Feedback available","readFeedback":"Read feedback","wrongAnswer":"Wrong answer","correctAnswer":"Correct answer","shouldCheck":"Should have been checked","shouldNotCheck":"Should not have been checked","noInput":"Please answer before viewing the solution","a11yCheck":"Check the answers. The responses will be marked as correct, incorrect, or unanswered.","a11yShowSolution":"Show the solution. The task will be marked with its correct solution.","a11yRetry":"Retry the task. Reset all responses and start the task over again."},"behaviour":{"enableRetry":true,"enableSolutionsButton":true,"enableCheckButton":true,"type":"auto","singlePoint":false,"randomAnswers":true,"showSolutionsRequiresInput":true,"confirmCheckDialog":false,"confirmRetryDialog":false,"autoCheck":false,"passPercentage":100,"showScorePoints":true},"confirmCheck":{"header":"Finish ?","body":"Are you sure you wish to finish ?","cancelLabel":"Cancel","confirmLabel":"Finish"},"confirmRetry":{"header":"Retry ?","body":"Are you sure you wish to retry ?","cancelLabel":"Cancel","confirmLabel":"Confirm"}},"subContentId":"3d0c7140-0a59-43b4-9676-7cf4d039719c","metadata":{"contentType":"Multiple Choice","license":"U","title":"True or False 1a"}},{"library":"H5P.MultiChoice 1.16","params":{"media":{"disableImageZooming":false},"question":"<p>True or False: Friction acts opposite to direction of motion.</p>","answers":[{"text":"<div>True</div>","correct":true,"tipsAndFeedback":{"chosenFeedback":"<div>Correct, True. Friction opposes motion.</div>"}},{"text":"<div>False</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong, statement is True.</div>"}}],"overallFeedback":[{"from":0,"to":100}],"UI":{"checkAnswerButton":"Check","submitAnswerButton":"Submit","showSolutionButton":"Show solution","tryAgainButton":"Retry","tipsLabel":"Show tip","scoreBarLabel":"You got :num out of :total points","tipAvailable":"Tip available","feedbackAvailable":"Feedback available","readFeedback":"Read feedback","wrongAnswer":"Wrong answer","correctAnswer":"Correct answer","shouldCheck":"Should have been checked","shouldNotCheck":"Should not have been checked","noInput":"Please answer before viewing the solution","a11yCheck":"Check the answers. The responses will be marked as correct, incorrect, or unanswered.","a11yShowSolution":"Show the solution. The task will be marked with its correct solution.","a11yRetry":"Retry the task. Reset all responses and start the task over again."},"behaviour":{"enableRetry":true,"enableSolutionsButton":true,"enableCheckButton":true,"type":"auto","singlePoint":false,"randomAnswers":true,"showSolutionsRequiresInput":true,"confirmCheckDialog":false,"confirmRetryDialog":false,"autoCheck":false,"passPercentage":100,"showScorePoints":true},"confirmCheck":{"header":"Finish ?","body":"Are you sure you wish to finish ?","cancelLabel":"Cancel","confirmLabel":"Finish"},"confirmRetry":{"header":"Retry ?","body":"Are you sure you wish to retry ?","cancelLabel":"Cancel","confirmLabel":"Confirm"}},"subContentId":"6207eddb-1c60-47bb-ac12-f387bae4ac62","metadata":{"contentType":"Multiple Choice","license":"U","title":"True or False 1b"}},{"library":"H5P.MultiChoice 1.16","params":{"media":{"disableImageZooming":false},"question":"<p>True or False: Larger resultant force gives larger acceleration for same mass.</p>","answers":[{"text":"<div>True</div>","correct":true,"tipsAndFeedback":{"chosenFeedback":"<div>Correct, True. a = F / m, larger F gives larger a.</div>"}},{"text":"<div>False</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong, statement is True.</div>"}}],"overallFeedback":[{"from":0,"to":100}],"UI":{"checkAnswerButton":"Check","submitAnswerButton":"Submit","showSolutionButton":"Show solution","tryAgainButton":"Retry","tipsLabel":"Show tip","scoreBarLabel":"You got :num out of :total points","tipAvailable":"Tip available","feedbackAvailable":"Feedback available","readFeedback":"Read feedback","wrongAnswer":"Wrong answer","correctAnswer":"Correct answer","shouldCheck":"Should have been checked","shouldNotCheck":"Should not have been checked","noInput":"Please answer before viewing the solution","a11yCheck":"Check the answers. The responses will be marked as correct, incorrect, or unanswered.","a11yShowSolution":"Show the solution. The task will be marked with its correct solution.","a11yRetry":"Retry the task. Reset all responses and start the task over again."},"behaviour":{"enableRetry":true,"enableSolutionsButton":true,"enableCheckButton":true,"type":"auto","singlePoint":false,"randomAnswers":true,"showSolutionsRequiresInput":true,"confirmCheckDialog":false,"confirmRetryDialog":false,"autoCheck":false,"passPercentage":100,"showScorePoints":true},"confirmCheck":{"header":"Finish ?","body":"Are you sure you wish to finish ?","cancelLabel":"Cancel","confirmLabel":"Finish"},"confirmRetry":{"header":"Retry ?","body":"Are you sure you wish to retry ?","cancelLabel":"Cancel","confirmLabel":"Confirm"}},"subContentId":"0318561a-09b0-4c01-9124-c1fa78163c88","metadata":{"contentType":"Multiple Choice","license":"U","title":"True or False 1c"}},{"library":"H5P.MultiChoice 1.16","params":{"media":{"disableImageZooming":false},"question":"<p>True or False: Force is a scalar quantity.</p>","answers":[{"text":"<div>True</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong, False. Force has direction, so vector.</div>"}},{"text":"<div>False</div>","correct":true,"tipsAndFeedback":{"chosenFeedback":"<div>Correct, False. Force is vector.</div>"}}],"overallFeedback":[{"from":0,"to":100}],"UI":{"checkAnswerButton":"Check","submitAnswerButton":"Submit","showSolutionButton":"Show solution","tryAgainButton":"Retry","tipsLabel":"Show tip","scoreBarLabel":"You got :num out of :total points","tipAvailable":"Tip available","feedbackAvailable":"Feedback available","readFeedback":"Read feedback","wrongAnswer":"Wrong answer","correctAnswer":"Correct answer","shouldCheck":"Should have been checked","shouldNotCheck":"Should not have been checked","noInput":"Please answer before viewing the solution","a11yCheck":"Check the answers. The responses will be marked as correct, incorrect, or unanswered.","a11yShowSolution":"Show the solution. The task will be marked with its correct solution.","a11yRetry":"Retry the task. Reset all responses and start the task over again."},"behaviour":{"enableRetry":true,"enableSolutionsButton":true,"enableCheckButton":true,"type":"auto","singlePoint":false,"randomAnswers":true,"showSolutionsRequiresInput":true,"confirmCheckDialog":false,"confirmRetryDialog":false,"autoCheck":false,"passPercentage":100,"showScorePoints":true},"confirmCheck":{"header":"Finish ?","body":"Are you sure you wish to finish ?","cancelLabel":"Cancel","confirmLabel":"Finish"},"confirmRetry":{"header":"Retry ?","body":"Are you sure you wish to retry ?","cancelLabel":"Cancel","confirmLabel":"Confirm"}},"subContentId":"b03aa542-5e63-4f1e-a66c-475b3f030ba9","metadata":{"contentType":"Multiple Choice","license":"U","title":"True or False 1d"}}],"texts":{"prevButton":"Previous question","previous":"Previous","nextButton":"Next question","next":"Next","finishButton":"Finish","submitButton":"Submit","textualProgress":"Question: @current of @total questions","jumpToQuestion":"Question %d of %total","questionLabel":"Question","readSpeakerProgress":"Question @current of @total","unansweredText":"Unanswered","answeredText":"Answered","currentQuestionText":"Current question","navigationLabel":"Questions","questionSetInstruction":"Choose question to display","noQuestionAdded":"No question has been added"},"disableBackwardsNavigation":false,"randomQuestions":false,"endGame":{"showResultPage":true,"showSolutionButton":true,"showRetryButton":true,"noResultMessage":"Finished","message":"Results","amountCorrect":"@finals of @totals correct","scoreBarLabel":"You got @finals out of @totals points","scoreHeader":"Score","overallFeedback":[{"from":0,"to":100}],"oldFeedback":{},"solutionButtonText":"Show solution","retryButtonText":"Retry","finishButtonText":"Finish","submitButtonText":"Submit","showAnimations":false,"skippable":false,"skipButtonText":"Skip video"},"override":{"checkButton":true}},"subContentId":"8c0422c5-e86c-4da9-a91b-61bf08a2c54e","metadata":{"contentType":"Question Set","license":"U","title":"True or False: Force and F = m × a"}},"useSeparator":"auto"},{"content":{"library":"H5P.DragText 1.10","params":{"media":{"disableImageZooming":false},"taskDescription":"<p>Drag the correct word or formula into each gap.</p>","textField":"Force is a *push* or *pull* measured in *newtons*. Resultant force is calculated with *F = m × a*. To find acceleration use *a = F / m*. Friction acts *opposite* to motion.","overallFeedback":[{"from":0,"to":100}],"checkAnswer":"Check","submitAnswer":"Submit","tryAgain":"Retry","showSolution":"Show solution","dropZoneIndex":"Drop Zone @index.","empty":"Drop Zone @index is empty.","contains":"Drop Zone @index contains draggable @draggable.","ariaDraggableIndex":"@index of @count draggables.","tipLabel":"Show tip","correctText":"Correct!","incorrectText":"Incorrect!","resetDropTitle":"Reset drop","resetDropDescription":"Are you sure you want to reset this drop zone?","grabbed":"Draggable is grabbed.","cancelledDragging":"Cancelled dragging.","correctAnswer":"Correct answer:","feedbackHeader":"Feedback","behaviour":{"enableRetry":true,"enableSolutionsButton":true,"enableCheckButton":true,"instantFeedback":false},"scoreBarLabel":"You got :num out of :total points","a11yCheck":"Check the answers. The responses will be marked as correct, incorrect, or unanswered.","a11yShowSolution":"Show the solution. The task will be marked with its correct solution.","a11yRetry":"Retry the task. Reset all responses and start the task over again."},"subContentId":"3ec18a33-d8c2-4ab9-8c58-7338e2cb19ba","metadata":{"contentType":"Drag the Words","license":"U","title":"Drag the Words: Force"}},"useSeparator":"auto"},{"content":{"library":"H5P.Dialogcards 1.9","params":{"title":"<p>Flash Cards: Exam Questions</p>","mode":"normal","description":"<p>Answer like an exam, then turn the card for solution.</p>","dialogs":[{"text":"<p>Q1. A car of mass 1000 kg accelerates at 2.0 m/s². Calculate the resultant force on the car. Explain why engine force must be greater than this. [3 marks]</p>","answer":"<strong>Formula/Concept:</strong> F = m × a for resultant force. Engine force must overcome friction and air resistance.<br><strong>Calculation/Explanation:</strong> F = 1000 × 2.0 = 2000 N<br><strong>Interpretation:</strong> Resultant force is 2000 N forward. Engine force is greater because part of it cancels friction, leaving 2000 N resultant.","tips":{}},{"text":"<p>Q2. A box is pushed with 100 N forward and friction is 30 N backward. Mass of box is 14 kg. Find resultant force and acceleration. [3 marks]</p>","answer":"<strong>Formula/Concept:</strong> Resultant force = forward force - friction, then a = F / m<br><strong>Calculation/Explanation:</strong> Resultant F = 100 - 30 = 70 N. a = 70 / 14 = 5.0 m/s²<br><strong>Interpretation:</strong> Box accelerates forward at 5.0 m/s² because resultant force is forward.","tips":{}},{"text":"<p>Q3. Same resultant force is applied to a 2 kg trolley and a 6 kg trolley. Compare their accelerations. [3 marks]</p>","answer":"<strong>Formula/Concept:</strong> a = F / m, acceleration is inversely proportional to mass for same force.<br><strong>Calculation/Explanation:</strong> Example F = 12 N. 2 kg: a = 12 / 2 = 6 m/s². 6 kg: a = 12 / 6 = 2 m/s²<br><strong>Interpretation:</strong> Lighter trolley accelerates 3 times more. Larger mass is harder to accelerate.","tips":{}},{"text":"<p>Q4. A student uses mass 500 g and acceleration 4 m/s² to get force 2000 N. Explain mistake and correct answer. [3 marks]</p>","answer":"<strong>Formula/Concept:</strong> F = m × a, m must be in kilograms<br><strong>Calculation/Explanation:</strong> Convert 500 g = 0.50 kg. F = 0.50 × 4 = 2.0 N<br><strong>Interpretation:</strong> Student used grams as kilograms, answer 1000 times too large. Correct force is 2.0 N.","tips":{}},{"text":"<p>Q5. A moving object has driving force equal to friction force. Describe its motion and explain using resultant force. [3 marks]</p>","answer":"<strong>Formula/Concept:</strong> Resultant force = driving force - friction. F = m × a<br><strong>Calculation/Explanation:</strong> Resultant F = 0 N, so a = 0 / m = 0 m/s²<br><strong>Interpretation:</strong> Acceleration is zero, object moves at constant velocity in straight line. It does not stop.","tips":{}}],"behaviour":{"enableRetry":true,"disableBackwardsNavigation":false,"scaleTextNotCard":false,"randomCards":false,"maxProficiency":5,"quickProgression":false},"answer":"Turn","next":"Next","prev":"Previous","retry":"Retry","correctAnswer":"I got it right!","incorrectAnswer":"I got it wrong","round":"Round @round","cardsLeft":"Cards left: @number","nextRound":"Proceed to round @round","startOver":"Start over","showSummary":"Next","summary":"Summary","summaryCardsRight":"Cards you got right:","summaryCardsWrong":"Cards you got wrong:","summaryCardsNotShown":"Cards in pool not shown:","summaryOverallScore":"Overall Score","summaryCardsCompleted":"Cards you have completed learning:","summaryCompletedRounds":"Completed rounds:","summaryAllDone":"Well done! You have mastered all @cards cards by getting them correct @max times!","progressText":"Card @card of @total","cardFrontLabel":"Card front","cardBackLabel":"Card back","tipButtonLabel":"Show tip","audioNotSupported":"Your browser does not support this audio","confirmStartingOver":{"header":"Start over?","body":"All progress will be lost. Are you sure you want to start over?","cancelLabel":"Cancel","confirmLabel":"Start over"}},"subContentId":"6f441d86-b3a5-4e1f-bc2d-8846003eb758","metadata":{"contentType":"Dialog Cards","license":"U","title":"Flash Cards: Exam Questions"}},"useSeparator":"auto"},{"content":{"library":"H5P.AdvancedText 1.1","params":{"text":"<h2>Summary</h2><h3>Common misconception</h3><p>People think a moving object needs a resultant force to keep moving, and it stops when force is removed. In physics, this is wrong: resultant force causes acceleration, change in velocity. With zero resultant force, object keeps constant velocity. It stops in real life because friction provides resultant force opposite motion.</p><h3>Common mistakes</h3><p>Use resultant force in F = m × a, not just push force. Subtract friction first.</p><p>Convert mass in grams to kilograms by dividing by 1000 before using formula.</p><p>Do not add opposite forces. Forces in opposite directions subtract, forces in same direction add.</p>"},"subContentId":"781eb41a-ad3f-4a40-a400-d51b5fe45e4b","metadata":{"contentType":"Text","license":"U","title":"Text"}},"useSeparator":"auto"},{"content":{"library":"H5P.AdvancedText 1.1","params":{"text":"<h2>Experiment: Investigating F = m × a</h2><p><strong>Assignment: Submit Aim, Apparatus, Method, Table, Graph, Conclusion.</strong></p><p><strong>Aim:</strong> To investigate how acceleration depends on resultant force for constant mass.</p><p><strong>Apparatus:</strong> Trolley, runway, pulley, string, slotted masses, light gates or ticker timer, balance.</p><p><strong>Method:</strong> 1) Measure trolley mass, keep constant. 2) Attach string over pulley to hanging masses. 3) Release trolley, measure acceleration using light gates. 4) Increase hanging force in steps, repeat, average. 5) Plot graph acceleration against resultant force.</p><p><strong>Expected result:</strong> Straight line through origin, gradient = 1 / m.</p><p><strong>Exam questions:</strong> Why keep trolley mass constant? Why compensate friction by tilting runway? How does graph prove a is proportional to F?</p><p><strong>Safety:</strong> Catch trolley at end, keep hanging masses low.</p>"},"subContentId":"06e003bb-6ac8-41c8-bbfa-9d3d95bff296","metadata":{"contentType":"Text","license":"U","title":"Text"}},"useSeparator":"auto"},{"content":{"library":"H5P.AdvancedText 1.1","params":{"text":"<h2>Essay Assignment</h2><p><strong>Title: Resultant force causes acceleration, not motion. Discuss.</strong></p><p>Write 300-400 words, exam long-answer style.</p><p><strong>Include:</strong> Definition force/resultant force, F = m × a with calculation, zero resultant force constant velocity, friction example car, same force different mass, common misconception.</p><p><strong>Marking points:</strong> Definitions [2], formula/calculation [3], zero resultant explanation [3], friction [2], conclusion [1].</p>"},"subContentId":"96d13fcc-68ef-42ab-a8a9-6331381713af","metadata":{"contentType":"Text","license":"U","title":"Text"}},"useSeparator":"auto"}]},"subContentId":"3d66274e-6306-408c-bc3b-54de56441ed9","metadata":{"contentType":"Page","license":"U","title":"1. Force and F = m × a"}},{"library":"H5P.Column 1.22","params":{"content":[{"content":{"library":"H5P.AdvancedText 1.1","params":{"text":"<h2>Speed and velocity</h2><p><strong>Speed:</strong> Distance travelled per unit time. Scalar. Unit m/s.</p><p><strong>Velocity:</strong> Speed in a given direction. Vector. Unit m/s.</p><p><strong>Formula: v = s / t</strong></p><p>v = speed (m/s), s = distance (m), t = time (s). Rearranged: s = v × t and t = s / v.</p><h2>Acceleration</h2><p><strong>Acceleration:</strong> Change in velocity per unit time. Vector. Unit m/s².</p><p><strong>Formula: a = (v - u) / t</strong></p><p>a = acceleration (m/s²), v = final velocity (m/s), u = initial velocity (m/s), t = time (s).</p>"},"subContentId":"33d09ed6-9f8e-4b9e-994f-a0babd9eff44","metadata":{"contentType":"Text","license":"U","title":"Text"}},"useSeparator":"auto"},{"content":{"library":"H5P.QuestionSet 1.21","params":{"introPage":{"showIntroPage":false,"startButtonText":"Start Quiz"},"progressType":"dots","passPercentage":50,"questions":[{"library":"H5P.MultiChoice 1.16","params":{"media":{"disableImageZooming":false},"question":"<p>Distance 100 m, time 20 s. Speed?</p>","answers":[{"text":"<div>5 m/s</div>","correct":true,"tipsAndFeedback":{"chosenFeedback":"<div>Correct. v = s / t = 100 / 20 = 5 m/s.</div>"}},{"text":"<div>2000 m/s</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. Multiplied.</div>"}},{"text":"<div>80 m/s</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. Subtracted.</div>"}}],"overallFeedback":[{"from":0,"to":100}],"UI":{"checkAnswerButton":"Check","submitAnswerButton":"Submit","showSolutionButton":"Show solution","tryAgainButton":"Retry","tipsLabel":"Show tip","scoreBarLabel":"You got :num out of :total points","tipAvailable":"Tip available","feedbackAvailable":"Feedback available","readFeedback":"Read feedback","wrongAnswer":"Wrong answer","correctAnswer":"Correct answer","shouldCheck":"Should have been checked","shouldNotCheck":"Should not have been checked","noInput":"Please answer before viewing the solution","a11yCheck":"Check the answers. The responses will be marked as correct, incorrect, or unanswered.","a11yShowSolution":"Show the solution. The task will be marked with its correct solution.","a11yRetry":"Retry the task. Reset all responses and start the task over again."},"behaviour":{"enableRetry":true,"enableSolutionsButton":true,"enableCheckButton":true,"type":"auto","singlePoint":false,"randomAnswers":true,"showSolutionsRequiresInput":true,"confirmCheckDialog":false,"confirmRetryDialog":false,"autoCheck":false,"passPercentage":100,"showScorePoints":true},"confirmCheck":{"header":"Finish ?","body":"Are you sure you wish to finish ?","cancelLabel":"Cancel","confirmLabel":"Finish"},"confirmRetry":{"header":"Retry ?","body":"Are you sure you wish to retry ?","cancelLabel":"Cancel","confirmLabel":"Confirm"}},"subContentId":"e1f3773a-2b90-446e-a8d0-c076f9c97974","metadata":{"contentType":"Multiple Choice","license":"U","title":"Motion 1"}},{"library":"H5P.MultiChoice 1.16","params":{"media":{"disableImageZooming":false},"question":"<p>Speed 8 m/s, time 5 s. Distance?</p>","answers":[{"text":"<div>40 m</div>","correct":true,"tipsAndFeedback":{"chosenFeedback":"<div>Correct. s = v × t = 8 × 5.</div>"}},{"text":"<div>1.6 m</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. Divided.</div>"}},{"text":"<div>13 m</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. Added.</div>"}}],"overallFeedback":[{"from":0,"to":100}],"UI":{"checkAnswerButton":"Check","submitAnswerButton":"Submit","showSolutionButton":"Show solution","tryAgainButton":"Retry","tipsLabel":"Show tip","scoreBarLabel":"You got :num out of :total points","tipAvailable":"Tip available","feedbackAvailable":"Feedback available","readFeedback":"Read feedback","wrongAnswer":"Wrong answer","correctAnswer":"Correct answer","shouldCheck":"Should have been checked","shouldNotCheck":"Should not have been checked","noInput":"Please answer before viewing the solution","a11yCheck":"Check the answers. The responses will be marked as correct, incorrect, or unanswered.","a11yShowSolution":"Show the solution. The task will be marked with its correct solution.","a11yRetry":"Retry the task. Reset all responses and start the task over again."},"behaviour":{"enableRetry":true,"enableSolutionsButton":true,"enableCheckButton":true,"type":"auto","singlePoint":false,"randomAnswers":true,"showSolutionsRequiresInput":true,"confirmCheckDialog":false,"confirmRetryDialog":false,"autoCheck":false,"passPercentage":100,"showScorePoints":true},"confirmCheck":{"header":"Finish ?","body":"Are you sure you wish to finish ?","cancelLabel":"Cancel","confirmLabel":"Finish"},"confirmRetry":{"header":"Retry ?","body":"Are you sure you wish to retry ?","cancelLabel":"Cancel","confirmLabel":"Confirm"}},"subContentId":"7406f0ab-7804-4a2b-8e1c-ee0e8f3930c4","metadata":{"contentType":"Multiple Choice","license":"U","title":"Motion 2"}},{"library":"H5P.MultiChoice 1.16","params":{"media":{"disableImageZooming":false},"question":"<p>u = 2 m/s, v = 12 m/s, t = 5 s. Acceleration?</p>","answers":[{"text":"<div>2 m/s²</div>","correct":true,"tipsAndFeedback":{"chosenFeedback":"<div>Correct. a = (12 - 2) / 5 = 2 m/s².</div>"}},{"text":"<div>2.8 m/s²</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. You added velocities.</div>"}},{"text":"<div>10 m/s²</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. Forgot divide by time.</div>"}}],"overallFeedback":[{"from":0,"to":100}],"UI":{"checkAnswerButton":"Check","submitAnswerButton":"Submit","showSolutionButton":"Show solution","tryAgainButton":"Retry","tipsLabel":"Show tip","scoreBarLabel":"You got :num out of :total points","tipAvailable":"Tip available","feedbackAvailable":"Feedback available","readFeedback":"Read feedback","wrongAnswer":"Wrong answer","correctAnswer":"Correct answer","shouldCheck":"Should have been checked","shouldNotCheck":"Should not have been checked","noInput":"Please answer before viewing the solution","a11yCheck":"Check the answers. The responses will be marked as correct, incorrect, or unanswered.","a11yShowSolution":"Show the solution. The task will be marked with its correct solution.","a11yRetry":"Retry the task. Reset all responses and start the task over again."},"behaviour":{"enableRetry":true,"enableSolutionsButton":true,"enableCheckButton":true,"type":"auto","singlePoint":false,"randomAnswers":true,"showSolutionsRequiresInput":true,"confirmCheckDialog":false,"confirmRetryDialog":false,"autoCheck":false,"passPercentage":100,"showScorePoints":true},"confirmCheck":{"header":"Finish ?","body":"Are you sure you wish to finish ?","cancelLabel":"Cancel","confirmLabel":"Finish"},"confirmRetry":{"header":"Retry ?","body":"Are you sure you wish to retry ?","cancelLabel":"Cancel","confirmLabel":"Confirm"}},"subContentId":"e5082206-c312-4600-88f2-d6e97e0f99d6","metadata":{"contentType":"Multiple Choice","license":"U","title":"Motion 3"}},{"library":"H5P.MultiChoice 1.16","params":{"media":{"disableImageZooming":false},"question":"<p>Object slows from 20 m/s to 5 m/s in 3 s. Acceleration?</p>","answers":[{"text":"<div>-5 m/s²</div>","correct":true,"tipsAndFeedback":{"chosenFeedback":"<div>Correct. a = (5 - 20) / 3 = -5 m/s², deceleration.</div>"}},{"text":"<div>5 m/s²</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong sign. Final velocity smaller, acceleration negative.</div>"}},{"text":"<div>25 m/s²</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. Added velocities.</div>"}}],"overallFeedback":[{"from":0,"to":100}],"UI":{"checkAnswerButton":"Check","submitAnswerButton":"Submit","showSolutionButton":"Show solution","tryAgainButton":"Retry","tipsLabel":"Show tip","scoreBarLabel":"You got :num out of :total points","tipAvailable":"Tip available","feedbackAvailable":"Feedback available","readFeedback":"Read feedback","wrongAnswer":"Wrong answer","correctAnswer":"Correct answer","shouldCheck":"Should have been checked","shouldNotCheck":"Should not have been checked","noInput":"Please answer before viewing the solution","a11yCheck":"Check the answers. The responses will be marked as correct, incorrect, or unanswered.","a11yShowSolution":"Show the solution. The task will be marked with its correct solution.","a11yRetry":"Retry the task. Reset all responses and start the task over again."},"behaviour":{"enableRetry":true,"enableSolutionsButton":true,"enableCheckButton":true,"type":"auto","singlePoint":false,"randomAnswers":true,"showSolutionsRequiresInput":true,"confirmCheckDialog":false,"confirmRetryDialog":false,"autoCheck":false,"passPercentage":100,"showScorePoints":true},"confirmCheck":{"header":"Finish ?","body":"Are you sure you wish to finish ?","cancelLabel":"Cancel","confirmLabel":"Finish"},"confirmRetry":{"header":"Retry ?","body":"Are you sure you wish to retry ?","cancelLabel":"Cancel","confirmLabel":"Confirm"}},"subContentId":"3effa923-70ce-4919-995a-e60c1638bc2c","metadata":{"contentType":"Multiple Choice","license":"U","title":"Motion 4"}},{"library":"H5P.MultiChoice 1.16","params":{"media":{"disableImageZooming":false},"question":"<p>Speed 36 km/h in m/s is:</p>","answers":[{"text":"<div>10 m/s</div>","correct":true,"tipsAndFeedback":{"chosenFeedback":"<div>Correct. Divide km/h by 3.6: 36 / 3.6 = 10 m/s.</div>"}},{"text":"<div>36 m/s</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. Must convert units.</div>"}},{"text":"<div>129.6 m/s</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong. Multiplied by 3.6 instead of divide.</div>"}}],"overallFeedback":[{"from":0,"to":100}],"UI":{"checkAnswerButton":"Check","submitAnswerButton":"Submit","showSolutionButton":"Show solution","tryAgainButton":"Retry","tipsLabel":"Show tip","scoreBarLabel":"You got :num out of :total points","tipAvailable":"Tip available","feedbackAvailable":"Feedback available","readFeedback":"Read feedback","wrongAnswer":"Wrong answer","correctAnswer":"Correct answer","shouldCheck":"Should have been checked","shouldNotCheck":"Should not have been checked","noInput":"Please answer before viewing the solution","a11yCheck":"Check the answers. The responses will be marked as correct, incorrect, or unanswered.","a11yShowSolution":"Show the solution. The task will be marked with its correct solution.","a11yRetry":"Retry the task. Reset all responses and start the task over again."},"behaviour":{"enableRetry":true,"enableSolutionsButton":true,"enableCheckButton":true,"type":"auto","singlePoint":false,"randomAnswers":true,"showSolutionsRequiresInput":true,"confirmCheckDialog":false,"confirmRetryDialog":false,"autoCheck":false,"passPercentage":100,"showScorePoints":true},"confirmCheck":{"header":"Finish ?","body":"Are you sure you wish to finish ?","cancelLabel":"Cancel","confirmLabel":"Finish"},"confirmRetry":{"header":"Retry ?","body":"Are you sure you wish to retry ?","cancelLabel":"Cancel","confirmLabel":"Confirm"}},"subContentId":"3912a40e-48eb-4c0b-be90-e5bc76b93756","metadata":{"contentType":"Multiple Choice","license":"U","title":"Motion 5"}}],"texts":{"prevButton":"Previous question","previous":"Previous","nextButton":"Next question","next":"Next","finishButton":"Finish","submitButton":"Submit","textualProgress":"Question: @current of @total questions","jumpToQuestion":"Question %d of %total","questionLabel":"Question","readSpeakerProgress":"Question @current of @total","unansweredText":"Unanswered","answeredText":"Answered","currentQuestionText":"Current question","navigationLabel":"Questions","questionSetInstruction":"Choose question to display","noQuestionAdded":"No question has been added"},"disableBackwardsNavigation":false,"randomQuestions":false,"endGame":{"showResultPage":true,"showSolutionButton":true,"showRetryButton":true,"noResultMessage":"Finished","message":"Results","amountCorrect":"@finals of @totals correct","scoreBarLabel":"You got @finals out of @totals points","scoreHeader":"Score","overallFeedback":[{"from":0,"to":100}],"oldFeedback":{},"solutionButtonText":"Show solution","retryButtonText":"Retry","finishButtonText":"Finish","submitButtonText":"Submit","showAnimations":false,"skippable":false,"skipButtonText":"Skip video"},"override":{"checkButton":true}},"subContentId":"bff33f69-fe44-4206-926d-22d2e84ec14e","metadata":{"contentType":"Question Set","license":"U","title":"Multiple Choice Questions: Motion"}},"useSeparator":"auto"},{"content":{"library":"H5P.QuestionSet 1.21","params":{"introPage":{"showIntroPage":false,"startButtonText":"Start Quiz"},"progressType":"dots","passPercentage":50,"questions":[{"library":"H5P.MultiChoice 1.16","params":{"media":{"disableImageZooming":false},"question":"<p>True or False: Velocity is speed in a given direction.</p>","answers":[{"text":"<div>True</div>","correct":true,"tipsAndFeedback":{"chosenFeedback":"<div>Correct, True. Velocity is vector.</div>"}},{"text":"<div>False</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong, statement is True.</div>"}}],"overallFeedback":[{"from":0,"to":100}],"UI":{"checkAnswerButton":"Check","submitAnswerButton":"Submit","showSolutionButton":"Show solution","tryAgainButton":"Retry","tipsLabel":"Show tip","scoreBarLabel":"You got :num out of :total points","tipAvailable":"Tip available","feedbackAvailable":"Feedback available","readFeedback":"Read feedback","wrongAnswer":"Wrong answer","correctAnswer":"Correct answer","shouldCheck":"Should have been checked","shouldNotCheck":"Should not have been checked","noInput":"Please answer before viewing the solution","a11yCheck":"Check the answers. The responses will be marked as correct, incorrect, or unanswered.","a11yShowSolution":"Show the solution. The task will be marked with its correct solution.","a11yRetry":"Retry the task. Reset all responses and start the task over again."},"behaviour":{"enableRetry":true,"enableSolutionsButton":true,"enableCheckButton":true,"type":"auto","singlePoint":false,"randomAnswers":true,"showSolutionsRequiresInput":true,"confirmCheckDialog":false,"confirmRetryDialog":false,"autoCheck":false,"passPercentage":100,"showScorePoints":true},"confirmCheck":{"header":"Finish ?","body":"Are you sure you wish to finish ?","cancelLabel":"Cancel","confirmLabel":"Finish"},"confirmRetry":{"header":"Retry ?","body":"Are you sure you wish to retry ?","cancelLabel":"Cancel","confirmLabel":"Confirm"}},"subContentId":"9f177795-732c-4a83-ab16-88fac40d5230","metadata":{"contentType":"Multiple Choice","license":"U","title":"True or False 2a"}},{"library":"H5P.MultiChoice 1.16","params":{"media":{"disableImageZooming":false},"question":"<p>True or False: Acceleration is zero when velocity is constant.</p>","answers":[{"text":"<div>True</div>","correct":true,"tipsAndFeedback":{"chosenFeedback":"<div>Correct, True. Change in velocity is zero.</div>"}},{"text":"<div>False</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong, statement is True.</div>"}}],"overallFeedback":[{"from":0,"to":100}],"UI":{"checkAnswerButton":"Check","submitAnswerButton":"Submit","showSolutionButton":"Show solution","tryAgainButton":"Retry","tipsLabel":"Show tip","scoreBarLabel":"You got :num out of :total points","tipAvailable":"Tip available","feedbackAvailable":"Feedback available","readFeedback":"Read feedback","wrongAnswer":"Wrong answer","correctAnswer":"Correct answer","shouldCheck":"Should have been checked","shouldNotCheck":"Should not have been checked","noInput":"Please answer before viewing the solution","a11yCheck":"Check the answers. The responses will be marked as correct, incorrect, or unanswered.","a11yShowSolution":"Show the solution. The task will be marked with its correct solution.","a11yRetry":"Retry the task. Reset all responses and start the task over again."},"behaviour":{"enableRetry":true,"enableSolutionsButton":true,"enableCheckButton":true,"type":"auto","singlePoint":false,"randomAnswers":true,"showSolutionsRequiresInput":true,"confirmCheckDialog":false,"confirmRetryDialog":false,"autoCheck":false,"passPercentage":100,"showScorePoints":true},"confirmCheck":{"header":"Finish ?","body":"Are you sure you wish to finish ?","cancelLabel":"Cancel","confirmLabel":"Finish"},"confirmRetry":{"header":"Retry ?","body":"Are you sure you wish to retry ?","cancelLabel":"Cancel","confirmLabel":"Confirm"}},"subContentId":"4e0fd44c-37e4-4410-8155-bf19c5b51c95","metadata":{"contentType":"Multiple Choice","license":"U","title":"True or False 2b"}},{"library":"H5P.MultiChoice 1.16","params":{"media":{"disableImageZooming":false},"question":"<p>True or False: Deceleration means acceleration is positive.</p>","answers":[{"text":"<div>True</div>","correct":false,"tipsAndFeedback":{"chosenFeedback":"<div>Wrong, False. Deceleration is negative acceleration.</div>"}},{"text":"<div>False</div>","correct":true,"tipsAndFeedback":{"chosenFeedback":"<div>Correct, False.</div>"}}],"overallFeedback":[{"from":0,"to":100}],"UI":{"checkAnswerButton":"Check","submitAnswerButton":"Submit","showSolutionButton":"Show solution","tryAgainButton":"Retry","tipsLabel":"Show tip","scoreBarLabel":"You got :num out of :total points","tipAvailable":"Tip available","feedbackAvailable":"Feedback available","readFeedback":"Read feedback","wrongAnswer":"Wrong answer","correctAnswer":"Correct answer","shouldCheck":"Should have been checked","shouldNotCheck":"Should not have been checked","noInput":"Please answer before viewing the solution","a11yCheck":"Check the answers. The responses will be marked as correct, incorrect, or unanswered.","a11yShowSolution":"Show the solution. The task will be marked with its correct solution.","a11yRetry":"Retry the task. Reset all responses and start the task over again."},"behaviour":{"enableRetry":true,"enableSolutionsButton":true,"enableCheckButton":true,"type":"auto","singlePoint":false,"randomAnswers":true,"showSolutionsRequiresInput":true,"confirmCheckDialog":false,"confirmRetryDialog":false,"autoCheck":false,"passPercentage":100,"showScorePoints":true},"confirmCheck":{"header":"Finish ?","body":"Are you sure you wish to finish ?","cancelLabel":"Cancel","confirmLabel":"Finish"},"confirmRetry":{"header":"Retry ?","body":"Are you sure you wish to retry ?","cancelLabel":"Cancel","confirmLabel":"Confirm"}},"subContentId":"3d5a0a9c-3b8f-4097-a1aa-49a9079adf29","metadata":{"contentType":"Multiple Choice","license":"U","title":"True or False 2c"}}],"texts":{"prevButton":"Previous question","previous":"Previous","nextButton":"Next question","next":"Next","finishButton":"Finish","submitButton":"Submit","textualProgress":"Question: @current of @total questions","jumpToQuestion":"Question %d of %total","questionLabel":"Question","readSpeakerProgress":"Question @current of @total","unansweredText":"Unanswered","answeredText":"Answered","currentQuestionText":"Current question","navigationLabel":"Questions","questionSetInstruction":"Choose question to display","noQuestionAdded":"No question has been added"},"disableBackwardsNavigation":false,"randomQuestions":false,"endGame":{"showResultPage":true,"showSolutionButton":true,"showRetryButton":true,"noResultMessage":"Finished","message":"Results","amountCorrect":"@finals of @totals correct","scoreBarLabel":"You got @finals out of @totals points","scoreHeader":"Score","overallFeedback":[{"from":0,"to":100}],"oldFeedback":{},"solutionButtonText":"Show solution","retryButtonText":"Retry","finishButtonText":"Finish","submitButtonText":"Submit","showAnimations":false,"skippable":false,"skipButtonText":"Skip video"},"override":{"checkButton":true}},"subContentId":"8607b182-5612-4b30-a2c5-11cd9c96d7da","metadata":{"contentType":"Question Set","license":"U","title":"True or False: Motion"}},"useSeparator":"auto"},{"content":{"library":"H5P.DragText 1.10","params":{"media":{"disableImageZooming":false},"taskDescription":"<p>Drag the correct word or formula into each gap.</p>","textField":"Speed is calculated with *v = s / t*. Velocity is speed in a given *direction*. Acceleration is calculated with *a = (v - u) / t*. Unit of acceleration is *m/s²*.","overallFeedback":[{"from":0,"to":100}],"checkAnswer":"Check","submitAnswer":"Submit","tryAgain":"Retry","showSolution":"Show solution","dropZoneIndex":"Drop Zone @index.","empty":"Drop Zone @index is empty.","contains":"Drop Zone @index contains draggable @draggable.","ariaDraggableIndex":"@index of @count draggables.","tipLabel":"Show tip","correctText":"Correct!","incorrectText":"Incorrect!","resetDropTitle":"Reset drop","resetDropDescription":"Are you sure you want to reset this drop zone?","grabbed":"Draggable is grabbed.","cancelledDragging":"Cancelled dragging.","correctAnswer":"Correct answer:","feedbackHeader":"Feedback","behaviour":{"enableRetry":true,"enableSolutionsButton":true,"enableCheckButton":true,"instantFeedback":false},"scoreBarLabel":"You got :num out of :total points","a11yCheck":"Check the answers. The responses will be marked as correct, incorrect, or unanswered.","a11yShowSolution":"Show the solution. The task will be marked with its correct solution.","a11yRetry":"Retry the task. Reset all responses and start the task over again."},"subContentId":"7cd21721-1faa-48b1-9506-f1ee0c3ee706","metadata":{"contentType":"Drag the Words","license":"U","title":"Drag the Words: Motion"}},"useSeparator":"auto"},{"content":{"library":"H5P.Dialogcards 1.9","params":{"title":"<p>Flash Cards: Exam Questions</p>","mode":"normal","description":"<p>Answer like an exam, then turn the card for solution.</p>","dialogs":[{"text":"<p>Q1. A cyclist travels 300 m in 60 s, then 200 m in 25 s. Calculate average speed for whole journey. [3 marks]</p>","answer":"<strong>Formula/Concept:</strong> Average speed v = total distance / total time<br><strong>Calculation/Explanation:</strong> Total s = 300 + 200 = 500 m. Total t = 60 + 25 = 85 s. v = 500 / 85 = 5.9 m/s<br><strong>Interpretation:</strong> Average speed is not average of two speeds; use total distance divided by total time.","tips":{}},{"text":"<p>Q2. A car accelerates from rest to 20 m/s in 8.0 s. Calculate acceleration and distance travelled assuming uniform acceleration. [4 marks]</p>","answer":"<strong>Formula/Concept:</strong> a = (v - u) / t, average velocity = (u + v) / 2, s = average velocity × t<br><strong>Calculation/Explanation:</strong> a = (20 - 0) / 8.0 = 2.5 m/s². Average velocity = 10 m/s. s = 10 × 8.0 = 80 m<br><strong>Interpretation:</strong> Car gains 2.5 m/s each second and travels 80 m while accelerating.","tips":{}},{"text":"<p>Q3. A bus brakes from 15 m/s to rest in 5.0 s. Calculate acceleration and explain sign. [3 marks]</p>","answer":"<strong>Formula/Concept:</strong> a = (v - u) / t<br><strong>Calculation/Explanation:</strong> a = (0 - 15) / 5.0 = -3.0 m/s²<br><strong>Interpretation:</strong> Negative sign shows deceleration, velocity decreasing. Magnitude of deceleration is 3.0 m/s².","tips":{}},{"text":"<p>Q4. Student converts 72 km/h to m/s as 259 m/s. Explain mistake and correct conversion. [3 marks]</p>","answer":"<strong>Formula/Concept:</strong> To convert km/h to m/s divide by 3.6<br><strong>Calculation/Explanation:</strong> 72 / 3.6 = 20 m/s. Student multiplied by 3.6<br><strong>Interpretation:</strong> Correct speed is 20 m/s. Multiplying gives unrealistic speed.","tips":{}},{"text":"<p>Q5. Object moves in circle at constant speed. Is it accelerating? Explain. [3 marks]</p>","answer":"<strong>Formula/Concept:</strong> Acceleration is change in velocity. Velocity includes direction.<br><strong>Calculation/Explanation:</strong> Speed magnitude constant, but direction changes continuously, so velocity changes.<br><strong>Interpretation:</strong> Object is accelerating towards centre, even though speed is constant. Resultant force is needed towards centre.","tips":{}}],"behaviour":{"enableRetry":true,"disableBackwardsNavigation":false,"scaleTextNotCard":false,"randomCards":false,"maxProficiency":5,"quickProgression":false},"answer":"Turn","next":"Next","prev":"Previous","retry":"Retry","correctAnswer":"I got it right!","incorrectAnswer":"I got it wrong","round":"Round @round","cardsLeft":"Cards left: @number","nextRound":"Proceed to round @round","startOver":"Start over","showSummary":"Next","summary":"Summary","summaryCardsRight":"Cards you got right:","summaryCardsWrong":"Cards you got wrong:","summaryCardsNotShown":"Cards in pool not shown:","summaryOverallScore":"Overall Score","summaryCardsCompleted":"Cards you have completed learning:","summaryCompletedRounds":"Completed rounds:","summaryAllDone":"Well done! You have mastered all @cards cards by getting them correct @max times!","progressText":"Card @card of @total","cardFrontLabel":"Card front","cardBackLabel":"Card back","tipButtonLabel":"Show tip","audioNotSupported":"Your browser does not support this audio","confirmStartingOver":{"header":"Start over?","body":"All progress will be lost. Are you sure you want to start over?","cancelLabel":"Cancel","confirmLabel":"Start over"}},"subContentId":"033cb85a-87a9-4965-ab7b-82428ac2ac62","metadata":{"contentType":"Dialog Cards","license":"U","title":"Flash Cards: Exam Questions"}},"useSeparator":"auto"},{"content":{"library":"H5P.AdvancedText 1.1","params":{"text":"<h2>Summary</h2><h3>Common misconception</h3><p>People think acceleration only means speeding up. In physics, acceleration is change in velocity, so slowing down and changing direction are also acceleration.</p><h3>Common mistakes</h3><p>Convert km/h to m/s by dividing by 3.6, and minutes to seconds by multiplying by 60, before using formulas.</p><p>Use change in velocity v - u, not just final velocity, in a = (v - u) / t.</p><p>Average speed is total distance / total time, not average of speeds.</p>"},"subContentId":"7bcff209-1f49-4a12-8ec3-019584184ef5","metadata":{"contentType":"Text","license":"U","title":"Text"}},"useSeparator":"auto"},{"content":{"library":"H5P.AdvancedText 1.1","params":{"text":"<h2>Experiment: Measuring Speed and Acceleration</h2><p><strong>Assignment: Submit Aim, Apparatus, Method, Table, Graph, Conclusion.</strong></p><p><strong>Aim:</strong> To measure speed and acceleration of a trolley down a ramp.</p><p><strong>Apparatus:</strong> Ramp, trolley, light gates, timer, ruler, interrupt card.</p><p><strong>Method:</strong> 1) Measure distance between light gates. 2) Release trolley from rest, record time and velocity at each gate. 3) Calculate speed v = s / t and acceleration a = (v - u) / t. 4) Repeat and average.</p><p><strong>Exam questions:</strong> Why repeat? How improve accuracy? What does gradient of velocity-time graph give?</p><p><strong>Safety:</strong> Catch trolley at bottom of ramp.</p>"},"subContentId":"6d1d4558-45fa-40f1-98fc-57981a563e3a","metadata":{"contentType":"Text","license":"U","title":"Text"}},"useSeparator":"auto"},{"content":{"library":"H5P.AdvancedText 1.1","params":{"text":"<h2>Essay Assignment</h2><p><strong>Title: Speed, velocity and acceleration describe motion in different ways. Discuss.</strong></p><p>Write 300-400 words, exam long-answer style.</p><p><strong>Include:</strong> Definitions scalar/vector, formulas v = s / t and a = (v - u) / t with calculations, deceleration, circular motion acceleration, unit conversion mistake.</p><p><strong>Marking points:</strong> Definitions [3], formulas/calculations [3], deceleration/direction [3], conclusion [1].</p>"},"subContentId":"c7690e4b-3c40-4d55-bcc3-12be3d07c4c3","metadata":{"contentType":"Text","license":"U","title":"Text"}},"useSeparator":"auto"}]},"subContentId":"ed839a2a-0250-48e9-9a97-d18c6478dad5","metadata":{"contentType":"Page","license":"U","title":"2. Motion: Speed and Acceleration"}}],"behaviour":{"baseColor":"#1768c4","defaultTableOfContents":true,"progressIndicators":true,"progressAuto":true,"displaySummary":true,"enableRetry":true},"read":"Read","displayTOC":"Display &#39;Table of contents&#39;","hideTOC":"Hide &#39;Table of contents&#39;","page":"Page","next":"Next","nextPage":"Next page","previous":"Previous","previousPage":"Previous page","chapterCompleted":"Page completed!","partCompleted":"@pages of @total completed","incompleteChapter":"Incomplete page","navigateToTop":"Navigate to the top","markAsFinished":"I have finished this page","fullscreen":"Fullscreen","exitFullscreen":"Exit fullscreen","bookProgressSubtext":"@count of @total pages","interactionsProgressSubtext":"@count of @total interactions","submitReport":"Submit Report","restartLabel":"Restart","summaryHeader":"Summary","allInteractions":"All interactions","unansweredInteractions":"Unanswered interactions","scoreText":"@score / @maxscore","leftOutOfTotalCompleted":"@left of @max interactions completed","noInteractions":"No interactions","score":"Score","summaryAndSubmit":"Summary &amp; submit","noChapterInteractionBoldText":"You have not interacted with any pages.","noChapterInteractionText":"You have to interact with at least one page before you can see the summary.","yourAnswersAreSubmittedForReview":"Your answers are submitted for review!","bookProgress":"Book progress","interactionsProgress":"Interactions progress","totalScoreLabel":"Total score","a11y":{"progress":"Page @page of @total.","menu":"Toggle navigation menu"}}
+{
+  "presentation": {
+    "slides": [
+      {
+        "elements": [
+          {
+            "x": 6,
+            "y": 4,
+            "width": 88,
+            "height": 15,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h2 style=\"color:#17365d\">IGCSE Physics | Forces</h2>"
+              },
+              "subContentId": "7d566a48-abfb-4c3b-8d25-17bfd696c9ef"
+            }
+          },
+          {
+            "x": 8,
+            "y": 25,
+            "width": 84,
+            "height": 63,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h3>Learn \u2022 Apply \u2022 Check</h3><p>Forces and their effects, resultant force, Newton\u2019s laws, mass and weight, friction, moments, and exam technique.</p><p><strong>Learning goals:</strong> draw force diagrams, calculate F = ma and W = mg, explain motion, and solve moment problems.</p><p>Use the question slides to test your understanding.</p>"
+              },
+              "subContentId": "05cc04e4-165b-4395-8d86-66b95c417319"
+            }
+          }
+        ],
+        "slideBackgroundSelector": {
+          "fillColor": "#f7f9fc"
+        }
+      },
+      {
+        "elements": [
+          {
+            "x": 6,
+            "y": 4,
+            "width": 88,
+            "height": 15,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h2 style=\"color:#17365d\">1 | Forces are vectors</h2>"
+              },
+              "subContentId": "8761b0ae-38e5-44d1-9d55-04c420b2c9ad"
+            }
+          },
+          {
+            "x": 5,
+            "y": 24,
+            "width": 43,
+            "height": 66,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>A force is a <strong>push or pull</strong>, measured in newtons (N). It has a <strong>magnitude and direction</strong>.</p><p>Contact forces include friction, tension and normal contact force. Non-contact forces include gravitational and magnetic forces.</p><p><strong>Exam tip:</strong> Draw arrows from the object and label every force. Never label a force as \u201cmotion\u201d.</p>"
+              },
+              "subContentId": "cb75fe43-a369-4e93-a0b1-5e87ac0e03be"
+            }
+          },
+          {
+            "x": 51,
+            "y": 24,
+            "width": 44,
+            "height": 57,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "file": {
+                  "path": "images/create_a_tightly_composed_clean_03d1706b57.png",
+                  "mime": "image/png",
+                  "width": 1536,
+                  "height": 1024,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "alt": "Physics concept illustration"
+              },
+              "subContentId": "0476e684-d4ce-4383-8beb-37cfcc9f4bfc"
+            }
+          }
+        ],
+        "slideBackgroundSelector": {
+          "fillColor": "#f7f9fc"
+        }
+      },
+      {
+        "elements": [
+          {
+            "x": 6,
+            "y": 4,
+            "width": 88,
+            "height": 15,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h2 style=\"color:#17365d\">2 | Resultant force</h2>"
+              },
+              "subContentId": "86c0b5ba-2938-44d4-867b-36977229355d"
+            }
+          },
+          {
+            "x": 8,
+            "y": 25,
+            "width": 84,
+            "height": 65,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>The resultant force is the <strong>vector sum</strong> of all forces.</p><p>Example: 18 N right and 7 N left give <strong>11 N right</strong>.</p><p>When the resultant force is zero, an object is at rest or travels at constant velocity in a straight line.</p><p><strong>Exam tip:</strong> State the direction with your answer.</p>"
+              },
+              "subContentId": "4bde7fa0-b1f1-4561-b853-3abeb4c6f4a2"
+            }
+          }
+        ],
+        "slideBackgroundSelector": {
+          "fillColor": "#f7f9fc"
+        }
+      },
+      {
+        "elements": [
+          {
+            "x": 6,
+            "y": 4,
+            "width": 88,
+            "height": 15,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h2 style=\"color:#17365d\">CHECK 1 | Resultant force</h2>"
+              },
+              "subContentId": "fcfa3a44-cea6-480e-844e-9ab9067d2b5f"
+            }
+          },
+          {
+            "x": 7,
+            "y": 29,
+            "width": 86,
+            "height": 62,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "question": "<p>A trolley has 20 N acting right and 8 N acting left. What is the resultant force?</p>",
+                "answers": [
+                  {
+                    "correct": false,
+                    "text": "<p>28 N right</p>",
+                    "tipsAndFeedback": {
+                      "chosenFeedback": "Not quite. Review the force directions, units and formula, then retry."
+                    }
+                  },
+                  {
+                    "correct": true,
+                    "text": "<p>12 N right</p>",
+                    "tipsAndFeedback": {
+                      "chosenFeedback": "20 \u2212 8 = 12 N to the right."
+                    }
+                  },
+                  {
+                    "correct": false,
+                    "text": "<p>12 N left</p>",
+                    "tipsAndFeedback": {
+                      "chosenFeedback": "Not quite. Review the force directions, units and formula, then retry."
+                    }
+                  },
+                  {
+                    "correct": false,
+                    "text": "<p>0 N</p>",
+                    "tipsAndFeedback": {
+                      "chosenFeedback": "Not quite. Review the force directions, units and formula, then retry."
+                    }
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "auto",
+                  "singlePoint": true,
+                  "randomAnswers": false,
+                  "showSolutionsRequiresInput": true,
+                  "autoCheck": false
+                },
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100,
+                    "feedback": "Use the explanation to check your reasoning."
+                  }
+                ]
+              },
+              "subContentId": "f5eaf74f-1039-48b8-b642-8593e87a3df6"
+            }
+          }
+        ],
+        "slideBackgroundSelector": {
+          "fillColor": "#f7f9fc"
+        }
+      },
+      {
+        "elements": [
+          {
+            "x": 6,
+            "y": 4,
+            "width": 88,
+            "height": 15,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h2 style=\"color:#17365d\">3 | Newton\u2019s laws and F = ma</h2>"
+              },
+              "subContentId": "241f548b-d7ee-458a-8e65-dffd552118d6"
+            }
+          },
+          {
+            "x": 7,
+            "y": 23,
+            "width": 86,
+            "height": 69,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>First law:</strong> Motion does not change unless a resultant force acts.</p><p><strong>Second law:</strong> resultant force = mass \u00d7 acceleration, <strong>F = ma</strong>.</p><p>Example: a 4.0 kg trolley accelerates at 2.5 m/s\u00b2, so F = 4.0 \u00d7 2.5 = <strong>10 N</strong>.</p><p><strong>Third law:</strong> interacting objects exert equal and opposite forces on <em>different objects</em>.</p><p><strong>Exam tip:</strong> Convert g to kg before using F = ma.</p>"
+              },
+              "subContentId": "abf6a63a-6b78-4b76-abd3-08c497bc98c9"
+            }
+          }
+        ],
+        "slideBackgroundSelector": {
+          "fillColor": "#f7f9fc"
+        }
+      },
+      {
+        "elements": [
+          {
+            "x": 6,
+            "y": 4,
+            "width": 88,
+            "height": 15,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h2 style=\"color:#17365d\">CHECK 2 | Newton\u2019s second law</h2>"
+              },
+              "subContentId": "337caa21-ddf4-49d9-9997-7cb55ec46ce3"
+            }
+          },
+          {
+            "x": 7,
+            "y": 29,
+            "width": 86,
+            "height": 62,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "question": "<p>A 3 kg object experiences a resultant force of 15 N. Its acceleration is\u2026</p>",
+                "answers": [
+                  {
+                    "correct": false,
+                    "text": "<p>45 m/s\u00b2</p>",
+                    "tipsAndFeedback": {
+                      "chosenFeedback": "Not quite. Review the force directions, units and formula, then retry."
+                    }
+                  },
+                  {
+                    "correct": true,
+                    "text": "<p>5 m/s\u00b2</p>",
+                    "tipsAndFeedback": {
+                      "chosenFeedback": "a = F / m = 15 / 3 = 5 m/s\u00b2."
+                    }
+                  },
+                  {
+                    "correct": false,
+                    "text": "<p>0.2 m/s\u00b2</p>",
+                    "tipsAndFeedback": {
+                      "chosenFeedback": "Not quite. Review the force directions, units and formula, then retry."
+                    }
+                  },
+                  {
+                    "correct": false,
+                    "text": "<p>12 m/s\u00b2</p>",
+                    "tipsAndFeedback": {
+                      "chosenFeedback": "Not quite. Review the force directions, units and formula, then retry."
+                    }
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "auto",
+                  "singlePoint": true,
+                  "randomAnswers": false,
+                  "showSolutionsRequiresInput": true,
+                  "autoCheck": false
+                },
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100,
+                    "feedback": "Use the explanation to check your reasoning."
+                  }
+                ]
+              },
+              "subContentId": "8cd2017e-c720-4525-a9a2-6a84d8090320"
+            }
+          }
+        ],
+        "slideBackgroundSelector": {
+          "fillColor": "#f7f9fc"
+        }
+      },
+      {
+        "elements": [
+          {
+            "x": 6,
+            "y": 4,
+            "width": 88,
+            "height": 15,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h2 style=\"color:#17365d\">4 | Mass, weight and gravity</h2>"
+              },
+              "subContentId": "5c8dace3-243c-4951-9f5d-6d2d5f8162a5"
+            }
+          },
+          {
+            "x": 8,
+            "y": 24,
+            "width": 84,
+            "height": 67,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p><strong>Mass</strong> measures the amount of matter (kg); it does not change with location.</p><p><strong>Weight</strong> is gravitational force (N): <strong>W = mg</strong>, where g is gravitational field strength (N/kg).</p><p>Example: 6 kg at g = 10 N/kg has weight <strong>60 N</strong>.</p><p><strong>Exam tip:</strong> Use the g value supplied in the question, commonly 9.8 or 10 N/kg.</p>"
+              },
+              "subContentId": "d1c368fd-1193-4009-988e-7a08ed26ea54"
+            }
+          }
+        ],
+        "slideBackgroundSelector": {
+          "fillColor": "#f7f9fc"
+        }
+      },
+      {
+        "elements": [
+          {
+            "x": 6,
+            "y": 4,
+            "width": 88,
+            "height": 15,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h2 style=\"color:#17365d\">5 | Friction, drag and terminal velocity</h2>"
+              },
+              "subContentId": "9f1582bf-4800-49c8-945a-4acd26e6ec65"
+            }
+          },
+          {
+            "x": 5,
+            "y": 23,
+            "width": 44,
+            "height": 70,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>Friction and drag oppose relative motion. As a falling object speeds up, air resistance usually increases.</p><p>At <strong>terminal velocity</strong>, drag balances weight, so resultant force = 0 and acceleration = 0; the object continues at constant velocity.</p><p><strong>Exam tip:</strong> \u201cNo acceleration\u201d does not mean \u201cno motion\u201d.</p>"
+              },
+              "subContentId": "0eb42ef6-282a-48ef-8a59-9142d07b1fcc"
+            }
+          },
+          {
+            "x": 52,
+            "y": 27,
+            "width": 43,
+            "height": 52,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "file": {
+                  "path": "images/clean_educational_physics_illustration_c857c33d3d.png",
+                  "mime": "image/png",
+                  "width": 1536,
+                  "height": 1024,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "alt": "Physics concept illustration"
+              },
+              "subContentId": "5c8ad3c6-118b-4209-8aba-0885ff0fde36"
+            }
+          }
+        ],
+        "slideBackgroundSelector": {
+          "fillColor": "#f7f9fc"
+        }
+      },
+      {
+        "elements": [
+          {
+            "x": 6,
+            "y": 4,
+            "width": 88,
+            "height": 15,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h2 style=\"color:#17365d\">CHECK 3 | Terminal velocity</h2>"
+              },
+              "subContentId": "d4fd9891-0d05-4c08-b4f0-4dd02a08fe2d"
+            }
+          },
+          {
+            "x": 7,
+            "y": 29,
+            "width": 86,
+            "height": 62,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "question": "<p>A parachutist is falling at terminal velocity. Which statement is correct?</p>",
+                "answers": [
+                  {
+                    "correct": false,
+                    "text": "<p>Weight is zero</p>",
+                    "tipsAndFeedback": {
+                      "chosenFeedback": "Not quite. Review the force directions, units and formula, then retry."
+                    }
+                  },
+                  {
+                    "correct": true,
+                    "text": "<p>Air resistance equals weight</p>",
+                    "tipsAndFeedback": {
+                      "chosenFeedback": "Balanced vertical forces give zero acceleration, even while falling."
+                    }
+                  },
+                  {
+                    "correct": false,
+                    "text": "<p>Acceleration is increasing</p>",
+                    "tipsAndFeedback": {
+                      "chosenFeedback": "Not quite. Review the force directions, units and formula, then retry."
+                    }
+                  },
+                  {
+                    "correct": false,
+                    "text": "<p>Air resistance is zero</p>",
+                    "tipsAndFeedback": {
+                      "chosenFeedback": "Not quite. Review the force directions, units and formula, then retry."
+                    }
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "auto",
+                  "singlePoint": true,
+                  "randomAnswers": false,
+                  "showSolutionsRequiresInput": true,
+                  "autoCheck": false
+                },
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100,
+                    "feedback": "Use the explanation to check your reasoning."
+                  }
+                ]
+              },
+              "subContentId": "5c4daec6-7201-4c4d-8df3-7b21771dfdba"
+            }
+          }
+        ],
+        "slideBackgroundSelector": {
+          "fillColor": "#f7f9fc"
+        }
+      },
+      {
+        "elements": [
+          {
+            "x": 6,
+            "y": 4,
+            "width": 88,
+            "height": 15,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h2 style=\"color:#17365d\">6 | Moments and equilibrium</h2>"
+              },
+              "subContentId": "0291ad40-c41c-4823-a83f-7fa867984ed0"
+            }
+          },
+          {
+            "x": 5,
+            "y": 23,
+            "width": 45,
+            "height": 68,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<p>The <strong>moment of a force</strong> about a pivot = force \u00d7 <strong>perpendicular</strong> distance from pivot.</p><p>Moment unit: <strong>N m</strong>.</p><p>In rotational equilibrium: total clockwise moments = total anticlockwise moments.</p><p>Example: 12 N at 0.25 m gives <strong>3.0 N m</strong>.</p><p><strong>Exam tip:</strong> Measure the perpendicular distance to the force\u2019s line of action.</p>"
+              },
+              "subContentId": "65718407-df8d-4467-a180-6f38da8f0158"
+            }
+          },
+          {
+            "x": 53,
+            "y": 28,
+            "width": 42,
+            "height": 50,
+            "action": {
+              "library": "H5P.Image 1.1",
+              "params": {
+                "file": {
+                  "path": "images/clean_igcse_physics_textbook_illustrati_83612f23dc.png",
+                  "mime": "image/png",
+                  "width": 1536,
+                  "height": 1024,
+                  "copyright": {
+                    "license": "U"
+                  }
+                },
+                "alt": "Physics concept illustration"
+              },
+              "subContentId": "d9f16b8a-41a0-4925-a729-84b00ca89c51"
+            }
+          }
+        ],
+        "slideBackgroundSelector": {
+          "fillColor": "#f7f9fc"
+        }
+      },
+      {
+        "elements": [
+          {
+            "x": 6,
+            "y": 4,
+            "width": 88,
+            "height": 15,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h2 style=\"color:#17365d\">CHECK 4 | Moments</h2>"
+              },
+              "subContentId": "e1d0cd29-9fd9-4132-96cc-b0b50e2cfc64"
+            }
+          },
+          {
+            "x": 7,
+            "y": 29,
+            "width": 86,
+            "height": 62,
+            "action": {
+              "library": "H5P.MultiChoice 1.16",
+              "params": {
+                "question": "<p>A 10 N force acts perpendicular to a lever 0.40 m from the pivot. What is the moment?</p>",
+                "answers": [
+                  {
+                    "correct": false,
+                    "text": "<p>25 N m</p>",
+                    "tipsAndFeedback": {
+                      "chosenFeedback": "Not quite. Review the force directions, units and formula, then retry."
+                    }
+                  },
+                  {
+                    "correct": true,
+                    "text": "<p>4.0 N m</p>",
+                    "tipsAndFeedback": {
+                      "chosenFeedback": "Moment = 10 \u00d7 0.40 = 4.0 N m."
+                    }
+                  },
+                  {
+                    "correct": false,
+                    "text": "<p>0.04 N m</p>",
+                    "tipsAndFeedback": {
+                      "chosenFeedback": "Not quite. Review the force directions, units and formula, then retry."
+                    }
+                  },
+                  {
+                    "correct": false,
+                    "text": "<p>10.4 N m</p>",
+                    "tipsAndFeedback": {
+                      "chosenFeedback": "Not quite. Review the force directions, units and formula, then retry."
+                    }
+                  }
+                ],
+                "behaviour": {
+                  "enableRetry": true,
+                  "enableSolutionsButton": true,
+                  "enableCheckButton": true,
+                  "type": "auto",
+                  "singlePoint": true,
+                  "randomAnswers": false,
+                  "showSolutionsRequiresInput": true,
+                  "autoCheck": false
+                },
+                "overallFeedback": [
+                  {
+                    "from": 0,
+                    "to": 100,
+                    "feedback": "Use the explanation to check your reasoning."
+                  }
+                ]
+              },
+              "subContentId": "ae7350a4-a760-4afd-9442-0d0eca54da81"
+            }
+          }
+        ],
+        "slideBackgroundSelector": {
+          "fillColor": "#f7f9fc"
+        }
+      },
+      {
+        "elements": [
+          {
+            "x": 6,
+            "y": 4,
+            "width": 88,
+            "height": 15,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h2 style=\"color:#17365d\">Exam-ready checklist</h2>"
+              },
+              "subContentId": "227613e1-67fd-4bd2-95d9-b75ae41c2ef0"
+            }
+          },
+          {
+            "x": 7,
+            "y": 19,
+            "width": 86,
+            "height": 76,
+            "action": {
+              "library": "H5P.AdvancedText 1.1",
+              "params": {
+                "text": "<h3>Before you submit</h3><ul><li>Sketch and label forces with arrows and directions.</li><li>Identify the <strong>resultant</strong> force, not just one force.</li><li>Write formula \u2192 substitute values \u2192 answer with unit.</li><li>Use kg, N, m/s\u00b2, and N m correctly.</li><li>For constant velocity, say <strong>resultant force is zero</strong>.</li><li>For moments, use perpendicular distance and identify clockwise/anticlockwise.</li></ul><p><strong>Stretch:</strong> A 2 kg trolley has 9 N right and 3 N left. Resultant = 6 N right; acceleration = 3 m/s\u00b2 right.</p><p><small>Visual in this file was generated with Microsoft Copilot.</small></p>"
+              },
+              "subContentId": "c8a049cb-3f54-409e-85a3-ee58872e54da"
+            }
+          }
+        ],
+        "slideBackgroundSelector": {
+          "fillColor": "#f7f9fc"
+        }
+      }
+    ],
+    "keywordListEnabled": false
+  },
+  "override": {
+    "activeSurface": false
+  },
+  "l10n": {
+    "slide": "Slide",
+    "slides": "Slides",
+    "nextSlide": "Next slide",
+    "prevSlide": "Previous slide"
+  }
+}

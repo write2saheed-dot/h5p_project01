@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solved IGCSE Exam Papers | Online Cambridge School</title>
+
+  <style>
+    :root {
+      --background: #f4f7fc;
+      --surface: #fff;
+      --text: #17233b;
+      --muted: #465571;
+      --accent: #2345a5;
+      --border: #d9e2ef;
+      --tint: #f8faff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 1rem/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+
+    .container {
+      width: min(60rem, calc(100% - 2rem));
+      margin-inline: auto;
+    }
+
+    .site-header {
+      padding-block: 1rem;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .school-name {
+      display: block;
+      font-size: 1.25rem;
+    }
+
+    .school-level, .intro, .placeholder { color: var(--muted); }
+    main { padding-block: clamp(1.5rem, 5vw, 3rem); }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: .15em;
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    h1 {
+      margin: .75rem 0 .5rem;
+      font-size: clamp(1.8rem, 5vw, 2.75rem);
+      line-height: 1.15;
+    }
+
+    .intro { margin: 0 0 1.25rem; }
+
+    .year-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .year-nav a {
+      padding: .45rem .9rem;
+      border: 1px solid var(--border);
+      border-radius: .6rem;
+      background: var(--surface);
+      font-weight: 700;
+    }
+
+    .year-nav a:hover { background: #eef3ff; }
+
+    .year {
+      margin-bottom: 1.25rem;
+      padding: clamp(1rem, 3vw, 1.5rem);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      background: var(--surface);
+    }
+
+    .year h2 {
+      margin: 0 0 1rem;
+      font-size: 1.5rem;
+    }
+
+    .sessions {
+      display: grid;
+      gap: .75rem;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    }
+
+    .session {
+      padding: 1rem;
+      border: 1px solid var(--border);
+      border-radius: .85rem;
+      background: var(--tint);
+    }
+
+    .session h3 {
+      margin: 0 0 .4rem;
+      font-size: 1.15rem;
+    }
+
+    .placeholder { margin: 0; }
+
+    .paper-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .paper-list li + li {
+      margin-top: .75rem;
+      padding-top: .75rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .paper-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .25rem 1rem;
+      margin-top: .25rem;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container">
+      <strong class="school-name">Online Cambridge School</strong>
+      <span class="school-level">IGCSE</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <a href="./igcse-physics.html">&larr; Back to IGCSE Physics</a>
+    <h1>Solved IGCSE Exam Papers</h1>
+    <p class="intro">Find IGCSE Physics past papers and worked solutions by year and exam session.</p>
+
+    <nav class="year-nav" aria-label="Jump to an exam year">
+      <a href="#year-2021">2021</a>
+      <a href="#year-2025">2025</a>
+    </nav>
+
+    <!--
+      HOW TO ADD PAPERS
+      Replace the "coming soon" paragraph in a session with a list like this.
+      Change the component number and file paths to match your files.
+      Duplicate the li for each additional paper or variant in that session.
+      If a solution is not available yet, leave out its link until it is ready.
+
+      <ul class="paper-list">
+        <li>
+          <strong>Paper 42</strong>
+          <div class="paper-links">
+            <a href="./papers/2021/feb-mar/paper-42.pdf">
+              Question paper (PDF)
+            </a>
+            <a href="./papers/2021/feb-mar/paper-42-solution.pdf">
+              Worked solution (PDF)
+            </a>
+          </div>
+        </li>
+      </ul>
+    -->
+
+    <section class="year" aria-labelledby="year-2021">
+      <h2 id="year-2021">2021</h2>
+      <div class="sessions">
+        <section class="session" aria-labelledby="feb-mar-2021">
+          <h3 id="feb-mar-2021">Feb/Mar</h3>
+          <p class="placeholder">Papers and worked solutions coming soon.</p>
+        </section>
+
+        <section class="session" aria-labelledby="may-jun-2021">
+          <h3 id="may-jun-2021">May/Jun</h3>
+          <p class="placeholder">Papers and worked solutions coming soon.</p>
+        </section>
+
+        <section class="session" aria-labelledby="oct-nov-2021">
+          <h3 id="oct-nov-2021">Oct/Nov</h3>
+          <p class="placeholder">Papers and worked solutions coming soon.</p>
+        </section>
+      </div>
+    </section>
+
+    <section class="year" aria-labelledby="year-2025">
+      <h2 id="year-2025">2025</h2>
+      <div class="sessions">
+        <section class="session" aria-labelledby="feb-mar-2025">
+          <h3 id="feb-mar-2025">Feb/Mar</h3>
+          <p class="placeholder">Papers and worked solutions coming soon.</p>
+        </section>
+
+        <section class="session" aria-labelledby="may-jun-2025">
+          <h3 id="may-jun-2025">May/Jun</h3>
+          <p class="placeholder">Papers and worked solutions coming soon.</p>
+        </section>
+
+        <section class="session" aria-labelledby="oct-nov-2025">
+          <h3 id="oct-nov-2025">Oct/Nov</h3>
+          <p class="placeholder">Papers and worked solutions coming soon.</p>
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
